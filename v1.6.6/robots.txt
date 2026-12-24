@@ -1,0 +1,3 @@
+# Maqueta no oficial: no indexar en buscadores
+User-agent: *
+Disallow: /

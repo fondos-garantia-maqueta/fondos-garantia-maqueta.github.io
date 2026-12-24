@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Contacto y reclamos · Fondos de Garantía (maqueta no oficial)</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="aviso-maqueta" role="note"><strong>Maqueta / propuesta no oficial.</strong> Versión 1.2. Cifras, fechas y textos son de ejemplo.</div>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="marca" href="index.html" aria-label="Fondos de Garantía, inicio">
+        <picture>
+          <source media="(max-width: 374px)" srcset="img/logo-circulo.png" width="159" height="159">
+          <img src="img/logo-fondos.png" alt="" width="521" height="159">
+        </picture>
+      </a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button>
+      <nav class="nav-principal" id="nav-principal" aria-label="Principal">
+        <ul>
+          <li><a href="gerencia.html">La Gerencia</a></li>
+          <li><a href="documentos.html">Documentos</a></li>
+          <li><a href="index.html#resultados">Resultados</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+          <li><a href="calendario.html">Calendario</a></li>
+          <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        </ul>
+      </nav>
+      <a class="acceso-boton" href="acceso.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2Zm-7-2a2 2 0 1 1 4 0v2h-4V7Z"/></svg>
+        <span>SAFIO · SAFE<span class="visualmente-oculto"> — acceso a sistemas</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="heroe" aria-labelledby="titulo-contacto">
+      <div class="contenedor">
+        <div>
+          <nav class="migas" aria-label="Ruta"><ol><li><a href="index.html">Inicio</a></li><li aria-current="page">Contacto</li></ol></nav>
+          <h1 id="titulo-contacto">Contacto y reclamos</h1>
+          <p class="bajada">Escríbenos tu consulta o ingresa un reclamo. Te responderemos por correo.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="contenedor seccion">
+      <div class="contacto-rejilla">
+        <section aria-labelledby="titulo-form">
+          <h2 id="titulo-form">Escríbenos</h2>
+          <p><strong>Formulario de demostración:</strong> no envía ni guarda ningún dato.</p>
+
+          <div class="resumen-errores" id="resumen-errores" tabindex="-1" hidden>
+            <h3 style="color:#B3261E">Revisa estos campos</h3>
+            <ul></ul>
+          </div>
+
+          <form class="formulario" id="form-contacto" novalidate>
+            <fieldset class="campo">
+              <legend>¿Qué quieres hacer?</legend>
+              <div class="opciones">
+                <label class="opcion"><input type="radio" name="tipo" value="consulta" checked> Hacer una consulta</label>
+                <label class="opcion"><input type="radio" name="tipo" value="reclamo"> Ingresar un reclamo</label>
+              </div>
+            </fieldset>
+            <div class="campo">
+              <label for="perfil">Soy</label>
+              <select id="perfil" name="perfil">
+                <option>Persona</option><option>Empresa o pyme</option><option>Institución financiera</option><option>Otro</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="fondo">Fondo relacionado</label>
+              <select id="fondo" name="fondo">
+                <option value="">No lo sé</option><option value="fogape">FOGAPE</option><option value="fogaes">FOGAES</option><option value="fonavi">FONAVI</option>
+              </select>
+            </div>
+            <div class="campo">
+              <label for="nombre">Nombre</label>
+              <input id="nombre" name="nombre" type="text" autocomplete="name" aria-describedby="error-nombre" required>
+              <p class="error" id="error-nombre" hidden></p>
+            </div>
+            <div class="campo">
+              <label for="correo">Correo electrónico</label>
+              <span class="ayuda" id="ayuda-correo">Aquí te enviaremos la respuesta.</span>
+              <input id="correo" name="correo" type="email" autocomplete="email" aria-describedby="ayuda-correo error-correo" required>
+              <p class="error" id="error-correo" hidden></p>
+            </div>
+            <div class="campo" id="campo-institucion" hidden>
+              <label for="institucion">Institución financiera involucrada (opcional)</label>
+              <input id="institucion" name="institucion" type="text">
+            </div>
+            <div class="campo">
+              <label for="mensaje">Tu mensaje</label>
+              <span class="ayuda" id="ayuda-mensaje">No incluyas claves ni datos de tarjetas.</span>
+              <textarea id="mensaje" name="mensaje" aria-describedby="ayuda-mensaje error-mensaje" required></textarea>
+              <p class="error" id="error-mensaje" hidden></p>
+            </div>
+            <div><button class="boton primario" type="submit">Enviar</button></div>
+          </form>
+
+          <div class="confirmacion" id="confirmacion" tabindex="-1" hidden>
+            <h3>Recibimos tu <span data-tipo>consulta</span> (simulado)</h3>
+            <p>En el sitio real llegaría una respuesta a <strong data-correo></strong>. En esta maqueta no se envió ni guardó ningún dato.</p>
+            <button class="boton secundario" type="button" id="otra-consulta">Escribir otra</button>
+          </div>
+        </section>
+
+        <aside class="canales" aria-label="Otros canales">
+          <div class="canal">
+            <h3>Antes de escribir</h3>
+            <p>Muchas dudas ya tienen respuesta en <a href="preguntas-frecuentes.html">Preguntas frecuentes</a>.</p>
+          </div>
+          <div class="canal">
+            <h3>Reclamos sobre un crédito</h3>
+            <p>Primero dirígete a la institución que te dio el crédito. Si no quedas conforme, ingresa tu reclamo aquí. <span class="ejemplo">ejemplo</span></p>
+          </div>
+          <div class="canal">
+            <h3>Instituciones financieras</h3>
+            <p>Para temas de SAFIO o SAFE, usa el soporte de cada sistema. <a href="acceso.html">Ir a acceso a sistemas</a></p>
+          </div>
+          <div class="canal">
+            <h3>Teléfono y horario</h3>
+            <p>600 000 0000 · lunes a viernes, 9:00 a 18:00 <span class="ejemplo">ejemplo</span></p>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Fondos de Garantía · Administrados por BancoEstado<br><small>Maqueta no oficial para discusión.</small></p>
+      <ul>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="calendario.html">Calendario</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html?tipo=reclamo">Reclamos</a></li>
+        <li><a href="#" data-demo="Maqueta: declaración de accesibilidad aún no construida.">Accesibilidad</a></li>
+      </ul>
+    </div>
+    <nav class="contenedor organismos" aria-labelledby="titulo-organismos">
+      <h2 id="titulo-organismos">Organismos relacionados</h2>
+      <ul>
+        <li><a href="https://www.sii.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>SII <span aria-hidden="true">↗</span></strong><span>Servicio de Impuestos Internos</span><small>Trámites tributarios de personas y empresas</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+        <li><a href="https://www.cmfchile.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>CMF <span aria-hidden="true">↗</span></strong><span>Comisión para el Mercado Financiero</span><small>Fiscaliza FOGAPE y FOGAES</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/app.js"></script>
+  <script src="js/contacto.js"></script>
+</body>
+</html>

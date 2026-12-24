@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Noticias · Fondos de Garantía (maqueta no oficial)</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="aviso-maqueta" role="note"><strong>Maqueta / propuesta no oficial.</strong> Cifras, fechas y textos son de ejemplo.</div>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="marca" href="index.html" aria-label="Fondos de Garantía, inicio">
+        <picture>
+          <source media="(max-width: 374px)" srcset="img/logo-circulo.png" width="159" height="159">
+          <img src="img/logo-fondos.png" alt="" width="521" height="159">
+        </picture>
+      </a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button>
+      <nav class="nav-principal" id="nav-principal" aria-label="Principal">
+        <ul>
+          <li><a href="gerencia.html">La Gerencia</a></li>
+          <li><a href="index.html#resultados">Resultados</a></li>
+          <li><a href="noticias.html" aria-current="page">Noticias</a></li>
+          <li><a href="calendario.html">Calendario</a></li>
+          <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        </ul>
+      </nav>
+      <a class="acceso-boton" href="acceso.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2Zm-7-2a2 2 0 1 1 4 0v2h-4V7Z"/></svg>
+        <span>SAFIO · SAFE<span class="visualmente-oculto"> — acceso a sistemas</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="heroe" aria-labelledby="titulo-noticias">
+      <div class="contenedor">
+        <div>
+          <nav class="migas" aria-label="Ruta"><ol><li><a href="index.html">Inicio</a></li><li aria-current="page">Noticias</li></ol></nav>
+          <h1 id="titulo-noticias">Noticias</h1>
+          <p class="bajada">Novedades de FOGAPE, FOGAES y FONAVI: licitaciones, reportes y avances de cada fondo.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="contenedor seccion">
+      <p><span class="ejemplo">Noticias de ejemplo</span> Los titulares son ficticios y sirven solo para mostrar el diseño.</p>
+      <div class="filtros" role="group" aria-label="Filtrar noticias por fondo" data-objetivo="lista-noticias">
+        <button type="button" aria-pressed="true" data-fondo="todos">Todas</button>
+        <button type="button" aria-pressed="false" data-fondo="fogape">FOGAPE</button>
+        <button type="button" aria-pressed="false" data-fondo="fogaes">FOGAES</button>
+        <button type="button" aria-pressed="false" data-fondo="fonavi">FONAVI</button>
+      </div>
+      <ul class="noticias" id="lista-noticias" data-filtrable data-fondo="todos" aria-live="polite">
+        <li class="noticia destacada" data-fondos="fogape">
+          <div class="meta"><time>9 dic 2026</time><span class="chip fogape">FOGAPE</span><span class="ejemplo">ejemplo</span></div>
+          <h2><a href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Se publican las bases de la Licitación FOGAPE Tradicional 2027</a></h2>
+          <p>Las instituciones interesadas pueden revisar las bases, el calendario y los requisitos para presentar ofertas.</p>
+          <a class="leer" href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Leer noticia<span class="visualmente-oculto">: Se publican las bases de la Licitación FOGAPE Tradicional 2027</span> →</a>
+        </li>
+        <li class="noticia" data-fondos="fogape fogaes">
+          <div class="meta"><time>2 dic 2026</time><span class="chip fogape">FOGAPE</span><span class="chip fogaes">FOGAES</span><span class="ejemplo">ejemplo</span></div>
+          <h2><a href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Disponible el reporte de gestión de noviembre</a></h2>
+          <p>El reporte reúne montos garantizados, operaciones e instituciones participantes de FOGAPE y FOGAES.</p>
+          <a class="leer" href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Leer noticia<span class="visualmente-oculto">: Disponible el reporte de gestión de noviembre</span> →</a>
+        </li>
+        <li class="noticia" data-fondos="fonavi">
+          <div class="meta"><time>25 nov 2026</time><span class="chip fonavi">FONAVI</span><span class="ejemplo">ejemplo</span></div>
+          <h2><a href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">FONAVI: el proyecto de ley sigue en el Congreso</a></h2>
+          <p>El fondo comenzará a prepararse si la ley se aprueba.</p>
+          <a class="leer" href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Leer noticia<span class="visualmente-oculto">: FONAVI: el proyecto de ley sigue en el Congreso</span> →</a>
+        </li>
+        <li class="noticia" data-fondos="fogaes">
+          <div class="meta"><time>18 nov 2026</time><span class="chip fogaes">FOGAES</span><span class="ejemplo">ejemplo</span></div>
+          <h2><a href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">FOGAES Vivienda actualiza su reporte mensual</a></h2>
+          <p>El nuevo formato incluye datos por región y una tabla descargable en Excel.</p>
+          <a class="leer" href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Leer noticia<span class="visualmente-oculto">: FOGAES Vivienda actualiza su reporte mensual</span> →</a>
+        </li>
+        <li class="noticia" data-fondos="general">
+          <div class="meta"><time>10 nov 2026</time><span class="chip general">General</span><span class="ejemplo">ejemplo</span></div>
+          <h2><a href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Nuevo sitio único para los tres fondos de garantía</a></h2>
+          <p>FOGAPE, FOGAES y FONAVI reunirán su información en un solo lugar, más simple de navegar.</p>
+          <a class="leer" href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Leer noticia<span class="visualmente-oculto">: Nuevo sitio único para los tres fondos de garantía</span> →</a>
+        </li>
+        <li class="noticia" data-fondos="fogape">
+          <div class="meta"><time>28 oct 2026</time><span class="chip fogape">FOGAPE</span><span class="ejemplo">ejemplo</span></div>
+          <h2><a href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Resultados de la licitación FOGAPE de septiembre</a></h2>
+          <p>Se publicaron las garantías asignadas a cada institución participante.</p>
+          <a class="leer" href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Leer noticia<span class="visualmente-oculto">: Resultados de la licitación FOGAPE de septiembre</span> →</a>
+        </li>
+        <li class="noticia" data-fondos="fogaes">
+          <div class="meta"><time>15 oct 2026</time><span class="chip fogaes">FOGAES</span><span class="ejemplo">ejemplo</span></div>
+          <h2><a href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Reunión interbancaria FOGAES Construcción</a></h2>
+          <p>Instituciones financieras revisaron el funcionamiento del programa y sus próximos hitos.</p>
+          <a class="leer" href="#" data-demo="Maqueta: el detalle de la noticia aún no está construido.">Leer noticia<span class="visualmente-oculto">: Reunión interbancaria FOGAES Construcción</span> →</a>
+        </li>
+        <li class="vacio" hidden>No hay noticias de este fondo.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Fondos de Garantía · Administrados por BancoEstado<br><small>Maqueta no oficial para discusión.</small></p>
+      <ul>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="calendario.html">Calendario</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html?tipo=reclamo">Reclamos</a></li>
+        <li><a href="#" data-demo="Maqueta: declaración de accesibilidad aún no construida.">Accesibilidad</a></li>
+      </ul>
+    </div>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Preguntas frecuentes · Fondos de Garantía (maqueta no oficial)</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="aviso-maqueta" role="note"><strong>Maqueta / propuesta no oficial.</strong> Versión 1.2. Cifras, fechas y textos son de ejemplo.</div>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="marca" href="index.html" aria-label="Fondos de Garantía, inicio">
+        <picture>
+          <source media="(max-width: 374px)" srcset="img/logo-circulo.png" width="159" height="159">
+          <img src="img/logo-fondos.png" alt="" width="521" height="159">
+        </picture>
+      </a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button>
+      <nav class="nav-principal" id="nav-principal" aria-label="Principal">
+        <ul>
+          <li><a href="gerencia.html">La Gerencia</a></li>
+          <li><a href="documentos.html">Documentos</a></li>
+          <li><a href="index.html#resultados">Resultados</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+          <li><a href="calendario.html">Calendario</a></li>
+          <li><a href="preguntas-frecuentes.html" aria-current="page">Preguntas frecuentes</a></li>
+        </ul>
+      </nav>
+      <a class="acceso-boton" href="acceso.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2Zm-7-2a2 2 0 1 1 4 0v2h-4V7Z"/></svg>
+        <span>SAFIO · SAFE<span class="visualmente-oculto"> — acceso a sistemas</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="heroe" aria-labelledby="titulo-faq">
+      <div class="contenedor">
+        <div>
+          <nav class="migas" aria-label="Ruta"><ol><li><a href="index.html">Inicio</a></li><li aria-current="page">Preguntas frecuentes</li></ol></nav>
+          <h1 id="titulo-faq">Preguntas frecuentes</h1>
+          <p class="bajada">Respuestas cortas sobre FOGAPE, FOGAES y FONAVI, separadas para beneficiarios y para instituciones financieras.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="contenedor seccion">
+      <p><span class="ejemplo">Textos de ejemplo</span> Las respuestas deben validarse con la Gerencia antes de publicarse.</p>
+      <div class="pestanas" role="tablist" aria-label="Tipo de público">
+        <button type="button" role="tab" id="tab-beneficiarios" aria-selected="true" aria-controls="lista-faq" data-grupo="beneficiarios">Beneficiarios</button>
+        <button type="button" role="tab" id="tab-instituciones" aria-selected="false" aria-controls="lista-faq" data-grupo="instituciones" tabindex="-1">Instituciones financieras</button>
+      </div>
+      <div class="barra-faq">
+        <form class="buscador" role="search" data-simulado data-filtra>
+          <label class="visualmente-oculto" for="buscar-faq">Buscar en preguntas frecuentes</label>
+          <input id="buscar-faq" type="search" placeholder="Busca una palabra: clave, reclamo, licitación…">
+        </form>
+        <div class="filtros" role="group" aria-label="Filtrar preguntas por fondo" data-objetivo="lista-faq" style="margin:0">
+          <button type="button" aria-pressed="true" data-fondo="todos">Todos</button>
+          <button type="button" aria-pressed="false" data-fondo="fogape">FOGAPE</button>
+          <button type="button" aria-pressed="false" data-fondo="fogaes">FOGAES</button>
+          <button type="button" aria-pressed="false" data-fondo="fonavi">FONAVI</button>
+        </div>
+      </div>
+      <p id="contador-faq" class="sin-resultados" aria-live="polite"></p>
+      <div class="acordeon" id="lista-faq" role="tabpanel" aria-labelledby="tab-beneficiarios" data-fondo="todos">
+        <details data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Cómo obtengo un crédito con garantía FOGAPE?</summary>
+          <div class="respuesta"><p>Se pide en un banco o institución financiera participante. El fondo no presta dinero: respalda una parte del crédito para que la institución pueda aprobarlo aunque no tengas garantías suficientes.</p></div>
+        </details>
+        <details data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Quiénes pueden acceder a FOGAPE?</summary>
+          <div class="respuesta"><p>Micro, pequeñas y medianas empresas que cumplan los requisitos del reglamento vigente. La institución financiera revisa si tu empresa califica.</p></div>
+        </details>
+        <details data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿FOGAPE me presta el dinero directamente?</summary>
+          <div class="respuesta"><p>No. El crédito lo da el banco o la institución participante; FOGAPE solo respalda una parte de ese crédito.</p></div>
+        </details>
+        <details data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Qué programas FOGAES están vigentes?</summary>
+          <div class="respuesta"><p>FOGAES funciona por programas (por ejemplo, vivienda, construcción y empresas). Cada programa tiene sus propias condiciones y plazos, publicados en la sección del fondo.</p></div>
+        </details>
+        <details data-grupo="beneficiarios" data-fondo="fonavi">
+          <summary><span class="chip fonavi">FONAVI</span>¿Qué es FONAVI y cómo me beneficia?</summary>
+          <div class="respuesta"><p>Es un proyecto de ley en trámite. Compraría créditos hipotecarios a los bancos. Así los bancos liberan recursos para entregar nuevos créditos a más familias.</p></div>
+        </details>
+        <details data-grupo="beneficiarios" data-fondo="todos">
+          <summary>¿Qué pasa si no puedo pagar mi crédito?</summary>
+          <div class="respuesta"><p>La deuda sigue siendo tuya: la garantía protege a la institución, no reemplaza tu pago. Conversa con tu banco lo antes posible para revisar alternativas.</p></div>
+        </details>
+        <details data-grupo="beneficiarios" data-fondo="todos">
+          <summary>¿Dónde hago un reclamo?</summary>
+          <div class="respuesta"><p>Primero en la institución que te dio el crédito. Si no quedas conforme, puedes usar el formulario de reclamos de este sitio.</p></div>
+        </details>
+        <details data-grupo="instituciones" data-fondo="todos">
+          <summary>¿Cómo ingreso a SAFIO o SAFE?</summary>
+          <div class="respuesta"><p>Con el botón <strong>SAFIO · SAFE</strong>, arriba a la derecha en todas las páginas. Cada sistema mantiene su dirección, usuarios y claves actuales.</p></div>
+        </details>
+        <details data-grupo="instituciones" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Cómo participa mi institución en una licitación FOGAPE?</summary>
+          <div class="respuesta"><p>Las bases, fechas y resultados de cada licitación se publican en la sección Licitaciones y en la agenda del sitio.</p></div>
+        </details>
+        <details data-grupo="instituciones" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Dónde encuentro los reportes de los programas FOGAES?</summary>
+          <div class="respuesta"><p>En <a href="documentos.html?fondo=fogaes&amp;tipo=reportes">Documentos</a>, agrupados por programa. Cada programa muestra primero su último reporte.</p></div>
+        </details>
+        <details data-grupo="instituciones" data-fondo="fonavi">
+          <summary><span class="chip fonavi">FONAVI</span>¿Cuándo se abre la primera compra de cartera FONAVI?</summary>
+          <div class="respuesta"><p>No hay fecha: el proyecto de ley que crea el fondo sigue en el Congreso.</p></div>
+        </details>
+        <details data-grupo="instituciones" data-fondo="todos">
+          <summary>Olvidé mi clave de SAFIO o SAFE, ¿qué hago?</summary>
+          <div class="respuesta"><p>La recuperación de clave se hace dentro de cada sistema o con el administrador de usuarios de tu institución. Este sitio no gestiona claves.</p></div>
+        </details>
+      </div>
+      <p id="sin-resultados" class="sin-resultados" hidden>No encontramos preguntas con ese criterio. Prueba otra palabra o elige «Todos».</p>
+
+      <div class="tarjeta suave ayuda-final" style="margin-top:2rem">
+        <div>
+          <h2>¿No encontraste tu respuesta?</h2>
+          <p style="margin:0">Escríbenos o ingresa un reclamo. Te responderemos por correo.</p>
+        </div>
+        <a class="boton primario" href="contacto.html">Contactar</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Fondos de Garantía · Administrados por BancoEstado<br><small>Maqueta no oficial para discusión.</small></p>
+      <ul>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="calendario.html">Calendario</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html?tipo=reclamo">Reclamos</a></li>
+        <li><a href="#" data-demo="Maqueta: declaración de accesibilidad aún no construida.">Accesibilidad</a></li>
+      </ul>
+    </div>
+    <nav class="contenedor organismos" aria-labelledby="titulo-organismos">
+      <h2 id="titulo-organismos">Organismos relacionados</h2>
+      <ul>
+        <li><a href="https://www.sii.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>SII <span aria-hidden="true">↗</span></strong><span>Servicio de Impuestos Internos</span><small>Trámites tributarios de personas y empresas</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+        <li><a href="https://www.cmfchile.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>CMF <span aria-hidden="true">↗</span></strong><span>Comisión para el Mercado Financiero</span><small>Fiscaliza FOGAPE y FOGAES</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

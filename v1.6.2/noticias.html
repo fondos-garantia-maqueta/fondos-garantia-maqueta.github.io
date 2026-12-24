@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Noticias · Fondos de Garantía (maqueta no oficial)</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="aviso-maqueta" role="note"><strong>Maqueta / propuesta no oficial.</strong> Versión 1.6.2. Usa solo información pública, sin datos personales ni confidenciales. Lo marcado «ejemplo» es inventado.</div>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="marca" href="index.html" aria-label="Fondos de Garantía, inicio">
+        <picture>
+          <source media="(max-width: 374px)" srcset="img/logo-circulo.png" width="159" height="159">
+          <img src="img/logo-fondos.png" alt="" width="521" height="159">
+        </picture>
+      </a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button>
+      <nav class="nav-principal" id="nav-principal" aria-label="Principal">
+        <ul>
+          <li><a href="instituciones.html">Instituciones</a></li>
+          <li><a href="documentos.html">Documentos</a></li>
+          <li><a href="resultados.html">Resultados</a></li>
+          <li><a href="noticias.html" aria-current="page">Noticias</a></li>
+          <li><a href="preguntas-frecuentes.html">Preguntas</a></li>
+          <li><a href="gerencia.html">La Gerencia</a></li>
+        </ul>
+      </nav>
+      <a class="acceso-boton" href="acceso.html">
+        <span class="sello"><img src="img/logo-circulo.png" alt="" width="159" height="159"></span>
+        <span>SAFIO · SAFE<span class="visualmente-oculto"> — acceso a sistemas</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="heroe" aria-labelledby="titulo-noticias">
+      <div class="contenedor">
+        <div>
+          <nav class="migas" aria-label="Ruta"><ol><li><a href="index.html">Inicio</a></li><li aria-current="page">Noticias</li></ol></nav>
+          <h1 id="titulo-noticias">Noticias</h1>
+          <p class="bajada">Licitaciones, resultados y cambios de reglas de cada fondo.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="contenedor seccion">
+      <p>Resúmenes de noticias de fogape.cl, fogaes.cl y la prensa, con enlace a la publicación original. Las próximas fechas están en el <a href="calendario.html">calendario</a> y los reportes semanales, en <a href="documentos.html?tipo=reportes">Documentos</a>.</p>
+      <div class="filtros" role="group" aria-label="Filtrar noticias por fondo" data-objetivo="lista-noticias">
+        <button type="button" aria-pressed="true" data-fondo="todos">Todas</button>
+        <button type="button" aria-pressed="false" data-fondo="fogape">FOGAPE</button>
+        <button type="button" aria-pressed="false" data-fondo="fogaes">FOGAES</button>
+        <button type="button" aria-pressed="false" data-fondo="fonavi">FONAVI</button>
+      </div>
+      <ul class="noticias" id="lista-noticias" data-filtrable data-fondo="todos" aria-live="polite">
+        <li class="noticia destacada" data-fondos="fogape">
+          <div class="meta"><time datetime="2026-12-21">21 dic 2026</time><span class="chip fogape">FOGAPE</span></div>
+          <h2><a href="https://www.diarioestrategia.cl/texto-diario/mostrar/6141903/fogape-destina-cerca-416-mil-millones-apoyar-financiamiento-mipymes" target="_blank" rel="noopener noreferrer">FOGAPE licita UF 10 millones en garantías para pymes<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>Dieciséis instituciones pidieron UF 38,65 millones, casi cuatro veces lo ofrecido. En 2026, los créditos con FOGAPE suman UF 119,7 millones.</p>
+          <a class="leer" href="https://www.diarioestrategia.cl/texto-diario/mostrar/6141903/fogape-destina-cerca-416-mil-millones-apoyar-financiamiento-mipymes" target="_blank" rel="noopener noreferrer">Leer en diarioestrategia.cl<span class="visualmente-oculto">: FOGAPE licita UF 10 millones en garantías para pymes (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fonavi">
+          <div class="meta"><time datetime="2026-12-21">21 dic 2026</time><span class="chip fonavi">FONAVI</span></div>
+          <h2><a href="https://www.senado.cl/comunicaciones/noticias/reforma-al-mercado-de-capitales-y-financiamiento-de-la-casa-propia-vuelve" target="_blank" rel="noopener noreferrer">El Senado aprueba el proyecto que crea FONAVI<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>Vuelve a la Cámara de Diputadas y Diputados. El fondo compraría créditos hipotecarios de viviendas de hasta UF 6.000.</p>
+          <a class="leer" href="https://www.senado.cl/comunicaciones/noticias/reforma-al-mercado-de-capitales-y-financiamiento-de-la-casa-propia-vuelve" target="_blank" rel="noopener noreferrer">Leer en senado.cl<span class="visualmente-oculto">: El Senado aprueba el proyecto que crea FONAVI (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogaes">
+          <div class="meta"><time datetime="2026-08-19">19 ago 2026</time><span class="chip fogaes">FOGAES</span></div>
+          <h2><a href="https://fogaes.cl/sitio/2026/08/19/diario-oficial-publica-ley-n-21-836-que-extiende-y-aumenta-cobertura-de-subsidio-a-la-tasa-de-interes-hipotecaria/" target="_blank" rel="noopener noreferrer">El subsidio a la tasa hipotecaria sube a viviendas de hasta UF 6.000<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>La Ley 21.836 aumenta los cupos de 50.000 a 80.000 y extiende el programa Apoyo a la Vivienda Nueva hasta el 31 de mayo de 2028.</p>
+          <a class="leer" href="https://fogaes.cl/sitio/2026/08/19/diario-oficial-publica-ley-n-21-836-que-extiende-y-aumenta-cobertura-de-subsidio-a-la-tasa-de-interes-hipotecaria/" target="_blank" rel="noopener noreferrer">Leer en fogaes.cl<span class="visualmente-oculto">: El subsidio a la tasa hipotecaria sube a viviendas de hasta UF 6.000 (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogaes">
+          <div class="meta"><time datetime="2025-07-04">4 jul 2025</time><span class="chip fogaes">FOGAES</span></div>
+          <h2><a href="https://fogaes.cl/sitio/2025/07/04/fogaes-informa-resultados-de-licitacion-vivienda-en-el-marco-de-implementacion-de-la-ley-21-748/" target="_blank" rel="noopener noreferrer">Resultados de la licitación de vivienda<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>Doce instituciones pidieron más de UF 30 millones en garantías; se ofrecían UF 10 millones.</p>
+          <a class="leer" href="https://fogaes.cl/sitio/2025/07/04/fogaes-informa-resultados-de-licitacion-vivienda-en-el-marco-de-implementacion-de-la-ley-21-748/" target="_blank" rel="noopener noreferrer">Leer en fogaes.cl<span class="visualmente-oculto">: Resultados de la licitación de vivienda (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogaes">
+          <div class="meta"><time datetime="2025-07-04">4 jul 2025</time><span class="chip fogaes">FOGAES</span></div>
+          <h2><a href="https://fogaes.cl/sitio/2025/07/04/fogaes-informa-resultados-de-licitacion-construccion-en-el-marco-de-implementacion-de-la-ley-21-748/" target="_blank" rel="noopener noreferrer">Resultados de la licitación de construcción<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>Doce instituciones pidieron más de UF 19,5 millones en garantías; se ofrecían UF 3,6 millones.</p>
+          <a class="leer" href="https://fogaes.cl/sitio/2025/07/04/fogaes-informa-resultados-de-licitacion-construccion-en-el-marco-de-implementacion-de-la-ley-21-748/" target="_blank" rel="noopener noreferrer">Leer en fogaes.cl<span class="visualmente-oculto">: Resultados de la licitación de construcción (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogaes">
+          <div class="meta"><time datetime="2025-07-04">4 jul 2025</time><span class="chip fogaes">FOGAES</span></div>
+          <h2><a href="https://fogaes.cl/sitio/2025/07/04/fogaes-informa-resultados-de-licitacion-en-el-marco-de-programa-recuperacion-productiva-regional/" target="_blank" rel="noopener noreferrer">Resultados de la licitación para empresas del Biobío<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>Se asignaron UF 600.000 en garantías a medianas y grandes empresas, en el programa de Recuperación Productiva Regional.</p>
+          <a class="leer" href="https://fogaes.cl/sitio/2025/07/04/fogaes-informa-resultados-de-licitacion-en-el-marco-de-programa-recuperacion-productiva-regional/" target="_blank" rel="noopener noreferrer">Leer en fogaes.cl<span class="visualmente-oculto">: Resultados de la licitación para empresas del Biobío (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogape">
+          <div class="meta"><time datetime="2024-12-23">23 dic 2024</time><span class="chip fogape">FOGAPE</span></div>
+          <h2><a href="https://www.fogape.cl/2024/12/23/informacion-sobre-proxima-licitacion-fogape-tradicional/" target="_blank" rel="noopener noreferrer">Licitación FOGAPE Tradicional del 26 de diciembre de 2024<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>Invitación a las instituciones financieras a participar por garantías para créditos del primer trimestre de 2025.</p>
+          <a class="leer" href="https://www.fogape.cl/2024/12/23/informacion-sobre-proxima-licitacion-fogape-tradicional/" target="_blank" rel="noopener noreferrer">Leer en fogape.cl<span class="visualmente-oculto">: Licitación FOGAPE Tradicional del 26 de diciembre de 2024 (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogape">
+          <div class="meta"><time datetime="2024-10-14">14 oct 2024</time><span class="chip fogape">FOGAPE</span></div>
+          <h2><a href="https://www.fogape.cl/2024/10/14/diario-oficial-publica-decreto-que-amplia-accesibilidad-a-programa-fogape-chile-apoya-para-todas-las-actividades-economicas/" target="_blank" rel="noopener noreferrer">Chile Apoya se abre a todas las actividades económicas<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>Un decreto del Ministerio de Hacienda eliminó el límite a 89 actividades que tenía el programa.</p>
+          <a class="leer" href="https://www.fogape.cl/2024/10/14/diario-oficial-publica-decreto-que-amplia-accesibilidad-a-programa-fogape-chile-apoya-para-todas-las-actividades-economicas/" target="_blank" rel="noopener noreferrer">Leer en fogape.cl<span class="visualmente-oculto">: Chile Apoya se abre a todas las actividades económicas (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogape">
+          <div class="meta"><time datetime="2024-01-02">2 ene 2024</time><span class="chip fogape">FOGAPE</span></div>
+          <h2><a href="https://www.fogape.cl/2024/01/02/fogape-informa-resultados-de-licitacion-efectuada-el-28-diciembre-de-2023/" target="_blank" rel="noopener noreferrer">Resultados de la licitación de diciembre de 2023<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>Catorce instituciones pidieron UF 34,8 millones en garantías; se ofrecían UF 20 millones.</p>
+          <a class="leer" href="https://www.fogape.cl/2024/01/02/fogape-informa-resultados-de-licitacion-efectuada-el-28-diciembre-de-2023/" target="_blank" rel="noopener noreferrer">Leer en fogape.cl<span class="visualmente-oculto">: Resultados de la licitación de diciembre de 2023 (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogape">
+          <div class="meta"><time datetime="2023-12-22">22 dic 2023</time><span class="chip fogape">FOGAPE</span></div>
+          <h2><a href="https://www.fogape.cl/2023/12/22/informacion-proxima-licitacion-fogape-tradicional/" target="_blank" rel="noopener noreferrer">Licitación FOGAPE Tradicional del 28 de diciembre de 2023<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>Invitación a bancos, cooperativas reguladas por la CMF y sociedades de garantía.</p>
+          <a class="leer" href="https://www.fogape.cl/2023/12/22/informacion-proxima-licitacion-fogape-tradicional/" target="_blank" rel="noopener noreferrer">Leer en fogape.cl<span class="visualmente-oculto">: Licitación FOGAPE Tradicional del 28 de diciembre de 2023 (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogape fogaes">
+          <div class="meta"><time datetime="2023-12-04">4 dic 2023</time><span class="chip fogape">FOGAPE</span><span class="chip fogaes">FOGAES</span></div>
+          <h2><a href="https://www.fogape.cl/2023/12/04/cmf-pone-en-consulta-publica-modificacion-al-reglamento-del-fogape-y-actualiza-los-requerimientos-de-informacion/" target="_blank" rel="noopener noreferrer">La CMF consulta cambios al reglamento de FOGAPE<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>La propuesta cambia cómo se calcula el máximo que el fondo puede garantizar y actualiza la información que FOGAPE y FOGAES deben entregar.</p>
+          <a class="leer" href="https://www.fogape.cl/2023/12/04/cmf-pone-en-consulta-publica-modificacion-al-reglamento-del-fogape-y-actualiza-los-requerimientos-de-informacion/" target="_blank" rel="noopener noreferrer">Leer en fogape.cl<span class="visualmente-oculto">: La CMF consulta cambios al reglamento de FOGAPE (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogape">
+          <div class="meta"><time datetime="2023-10-10">10 oct 2023</time><span class="chip fogape">FOGAPE</span></div>
+          <h2><a href="https://www.fogape.cl/2023/10/10/vigencia-de-licitacion-de-fogape-tradicional-se-extiende-hasta-el-31-de-diciembre-de-2023/" target="_blank" rel="noopener noreferrer">Se amplía el plazo de la licitación de diciembre de 2022<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>Las instituciones pudieron usar sus garantías hasta el 31 de diciembre de 2023.</p>
+          <a class="leer" href="https://www.fogape.cl/2023/10/10/vigencia-de-licitacion-de-fogape-tradicional-se-extiende-hasta-el-31-de-diciembre-de-2023/" target="_blank" rel="noopener noreferrer">Leer en fogape.cl<span class="visualmente-oculto">: Se amplía el plazo de la licitación de diciembre de 2022 (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogape">
+          <div class="meta"><time datetime="2023-07-05">5 jul 2023</time><span class="chip fogape">FOGAPE</span></div>
+          <h2><a href="https://www.fogape.cl/2023/07/05/diario-oficial-publica-decreto-que-modifica-reglamento-de-programa-fogape-chile-apoya/" target="_blank" rel="noopener noreferrer">Chile Apoya se abre a todas las pymes<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>Un decreto eliminó los requisitos especiales que tenían las pequeñas y medianas empresas.</p>
+          <a class="leer" href="https://www.fogape.cl/2023/07/05/diario-oficial-publica-decreto-que-modifica-reglamento-de-programa-fogape-chile-apoya/" target="_blank" rel="noopener noreferrer">Leer en fogape.cl<span class="visualmente-oculto">: Chile Apoya se abre a todas las pymes (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="noticia" data-fondos="fogape">
+          <div class="meta"><time datetime="2022-12-26">26 dic 2022</time><span class="chip fogape">FOGAPE</span></div>
+          <h2><a href="https://www.fogape.cl/2022/12/26/fogape-adjudica-garantias-destinadas-a-financiamiento-chile-apoya/" target="_blank" rel="noopener noreferrer">Comienza FOGAPE Chile Apoya<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></h2>
+          <p>La primera licitación del programa entregó UF 30 millones en garantías a 16 instituciones.</p>
+          <a class="leer" href="https://www.fogape.cl/2022/12/26/fogape-adjudica-garantias-destinadas-a-financiamiento-chile-apoya/" target="_blank" rel="noopener noreferrer">Leer en fogape.cl<span class="visualmente-oculto">: Comienza FOGAPE Chile Apoya (se abre en otra pestaña)</span> <span aria-hidden="true">↗</span></a>
+        </li>
+        <li class="vacio" hidden>No hay noticias de este fondo.</li>
+      </ul>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Fondos de Garantía · Administrados por BancoEstado<br><small>Maqueta no oficial para discusión. Datos de fuentes públicas: fogape.cl, fogaes.cl, CMF, Diario Oficial, Senado, Banco Central y prensa.</small></p>
+      <ul>
+        <li><a href="buscar.html">Buscar</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="calendario.html">Calendario</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html?tipo=reclamo">Reclamos</a></li>
+        <li><a href="#" data-demo="Maqueta: declaración de accesibilidad aún no construida.">Accesibilidad</a></li>
+      </ul>
+    </div>
+    <nav class="contenedor organismos" aria-labelledby="titulo-organismos">
+      <h2 id="titulo-organismos">Organismos relacionados</h2>
+      <ul>
+        <li><a href="https://www.sii.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>SII <span aria-hidden="true">↗</span></strong><span>Servicio de Impuestos Internos</span><small>Trámites tributarios de personas y empresas</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+        <li><a href="https://www.cmfchile.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>CMF <span aria-hidden="true">↗</span></strong><span>Comisión para el Mercado Financiero</span><small>Fiscaliza FOGAPE y FOGAES</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

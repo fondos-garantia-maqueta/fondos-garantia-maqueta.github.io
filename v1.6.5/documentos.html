@@ -1,0 +1,781 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Documentos · Fondos de Garantía (maqueta no oficial)</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="aviso-maqueta" role="note"><strong>Maqueta / propuesta no oficial.</strong> Versión 1.6.5. Usa solo información pública, sin datos personales ni confidenciales. Lo marcado «ejemplo» es inventado.</div>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="marca" href="index.html" aria-label="Fondos de Garantía, inicio">
+        <picture>
+          <source media="(max-width: 374px)" srcset="img/logo-circulo.png" width="159" height="159">
+          <img src="img/logo-fondos.png" alt="" width="521" height="159">
+        </picture>
+      </a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button>
+      <nav class="nav-principal" id="nav-principal" aria-label="Principal">
+        <ul>
+          <li><a href="instituciones.html">Instituciones</a></li>
+          <li><a href="documentos.html" aria-current="page">Documentos</a></li>
+          <li><a href="resultados.html">Resultados</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+          <li><a href="preguntas-frecuentes.html">Preguntas</a></li>
+          <li><a href="gerencia.html">La Gerencia</a></li>
+        </ul>
+      </nav>
+      <a class="acceso-boton" href="acceso.html">
+        <span class="sello"><img src="img/logo-circulo.png" alt="" width="159" height="159"></span>
+        <span>SAFIO · SAFE<span class="visualmente-oculto"> — acceso a sistemas</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="heroe" aria-labelledby="titulo-documentos">
+      <div class="contenedor">
+        <div>
+          <nav class="migas" aria-label="Ruta"><ol><li><a href="index.html">Inicio</a></li><li aria-current="page">Documentos</li></ol></nav>
+          <h1 id="titulo-documentos">Documentos</h1>
+          <p class="bajada">Reportes, estados financieros, leyes y reglamentos de los fondos, en un solo lugar.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="contenedor seccion">
+      <p>Son documentos reales: cada enlace abre el original en fogape.cl, fogaes.cl o Ley Chile. Lista revisada el 21 de diciembre de 2026.</p>
+      <div class="barra-faq">
+        <form class="buscador" role="search" data-simulado data-filtra>
+          <label class="visualmente-oculto" for="buscar-documento">Buscar un documento</label>
+          <input id="buscar-documento" type="search" placeholder="Busca: vivienda, ley, inversión…">
+        </form>
+        <div class="filtros" role="group" aria-label="Filtrar documentos por fondo" data-objetivo="lista-documentos" style="margin:0">
+          <button type="button" aria-pressed="true" data-fondo="todos">Todos</button>
+          <button type="button" aria-pressed="false" data-fondo="fogape">FOGAPE</button>
+          <button type="button" aria-pressed="false" data-fondo="fogaes">FOGAES</button>
+          <button type="button" aria-pressed="false" data-fondo="fonavi">FONAVI</button>
+        </div>
+      </div>
+      <div class="barra-selectores">
+        <div class="campo">
+          <label for="tipo-documento">Tipo</label>
+          <select id="tipo-documento">
+            <option value="">Todos los tipos</option>
+            <option value="reportes">Reportes</option>
+            <option value="estados">Estados financieros</option>
+            <option value="normativa">Leyes y reglamentos</option>
+          </select>
+        </div>
+        <div class="campo">
+          <label for="anio-documento">Año</label>
+          <select id="anio-documento">
+            <option value="">Todos los años</option>
+<!-- ANIOS -->
+              <option>2026</option>
+              <option>2025</option>
+              <option>2024</option>
+              <option>2023</option>
+              <option>2022</option>
+              <option>2021</option>
+              <option>2020</option>
+              <option>2014</option>
+              <option>2009</option>
+              <option>2007</option>
+              <option>1980</option>
+<!-- /ANIOS -->
+          </select>
+        </div>
+        <button class="boton secundario" type="button" id="limpiar-documentos" hidden>Quitar filtros</button>
+      </div>
+      <p id="contador-documentos" class="sin-resultados" aria-live="polite"></p>
+      <div id="lista-documentos" data-fondo="todos">
+<!-- LISTA -->
+        <section class="grupo-documentos" data-tipo="reportes" aria-labelledby="h-reportes">
+          <h2 id="h-reportes">Reportes por programa</h2>
+          <article class="serie" data-fondos="fogaes" data-anios="2026 2025">
+            <div class="serie-titulo">
+              <div><span class="chip fogaes">FOGAES</span> <span class="estado abierta">Vigente</span><h3>Vivienda Nueva</h3><p>Reporte semanal de solicitudes.</p></div>
+              <a class="boton secundario chico" href="https://fogaes.cl/wp-content/uploads/2026/12/SOLICITUDES_VIVIENDA_NUEVA_11122026.pdf" target="_blank" rel="noopener noreferrer">Último: 11 dic 2026<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>
+            </div>
+            <details>
+              <summary>Ver todos los reportes por fecha</summary>
+              <div data-anio="2026">
+                <h4>2026</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/12/SOLICITUDES_VIVIENDA_NUEVA_11122026.pdf" target="_blank" rel="noopener noreferrer">11 dic<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/12/SOLICITUDES_VIVIENDA_NUEVA_04122026.pdf" target="_blank" rel="noopener noreferrer">4 dic<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/11/SOLICITUDES_VIVIENDA_NUEVA_27112026.pdf" target="_blank" rel="noopener noreferrer">27 nov<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/11/SOLICITUDES_VIVIENDA_NUEVA_20112026.pdf" target="_blank" rel="noopener noreferrer">20 nov<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/11/SOLICITUDES_VIVIENDA_NUEVA_13112026.pdf" target="_blank" rel="noopener noreferrer">13 nov<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/11/SOLICITUDES_VIVIENDA_NUEVA_06112026.pdf" target="_blank" rel="noopener noreferrer">6 nov<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/11/SOLICITUDES_VIVIENDA_NUEVA_30102026.pdf" target="_blank" rel="noopener noreferrer">30 oct<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/10/SOLICITUDES_VIVIENDA_NUEVA_23102026.pdf" target="_blank" rel="noopener noreferrer">23 oct<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/10/SOLICITUDES_VIVIENDA_NUEVA_16102026.pdf" target="_blank" rel="noopener noreferrer">16 oct<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/10/SOLICITUDES_VIVIENDA_NUEVA_09102026.pdf" target="_blank" rel="noopener noreferrer">9 oct<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/10/SOLICITUDES_VIVIENDA_NUEVA_02102026.pdf" target="_blank" rel="noopener noreferrer">2 oct<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/09/SOLICITUDES_VIVIENDA_NUEVA_25092026.pdf" target="_blank" rel="noopener noreferrer">25 sep<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/09/SOLICITUDES_VIVIENDA_NUEVA_21092026-2.pdf" target="_blank" rel="noopener noreferrer">21 sep<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/09/SOLICITUDES_VIVIENDA_NUEVA_11092026.pdf" target="_blank" rel="noopener noreferrer">11 sep<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/09/SOLICITUDES_VIVIENDA_NUEVA_04092026.pdf" target="_blank" rel="noopener noreferrer">4 sep<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/08/SOLICITUDES_VIVIENDA_NUEVA_28082026.pdf" target="_blank" rel="noopener noreferrer">28 ago<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/08/SOLICITUDES_VIVIENDA_NUEVA_21082026.pdf" target="_blank" rel="noopener noreferrer">21 ago<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/08/SOLICITUDES_VIVIENDA_NUEVA_14082026.pdf" target="_blank" rel="noopener noreferrer">14 ago<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/08/SOLICITUDES_VIVIENDA_NUEVA_07082026.pdf" target="_blank" rel="noopener noreferrer">7 ago<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/07/SOLICITUDES_VIVIENDA_NUEVA_31072026.pdf" target="_blank" rel="noopener noreferrer">31 jul<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/07/SOLICITUDES_VIVIENDA_NUEVA_24072026.pdf" target="_blank" rel="noopener noreferrer">24 jul<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/07/SOLICITUDES_VIVIENDA_NUEVA_17072026.pdf" target="_blank" rel="noopener noreferrer">17 jul<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/07/SOLICITUDES_VIVIENDA_NUEVA_10072026.pdf" target="_blank" rel="noopener noreferrer">10 jul<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/07/SOLICITUDES_VIVIENDA_NUEVA_03072026.pdf" target="_blank" rel="noopener noreferrer">3 jul<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/06/SOLICITUDES_VIVIENDA_NUEVA_26062026-1.pdf" target="_blank" rel="noopener noreferrer">26 jun<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/06/SOLICITUDES_VIVIENDA_NUEVA_19062026.pdf" target="_blank" rel="noopener noreferrer">19 jun<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/06/SOLICITUDES-PROGRAMA-VIVIENDA-NUEVA-12062026.pdf" target="_blank" rel="noopener noreferrer">12 jun<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/06/SOLICITUDES_VIVIENDA_NUEVA_05062026.pdf" target="_blank" rel="noopener noreferrer">5 jun<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/05/SOLICITUDES_VIVIENDA_NUEVA_29052026.pdf" target="_blank" rel="noopener noreferrer">29 may<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/05/SOLICITUDES_VIVIENDA_NUEVA_22052026.pdf" target="_blank" rel="noopener noreferrer">22 may<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/05/SOLICITUDES_VIVIENDA_NUEVA_15052026.pdf" target="_blank" rel="noopener noreferrer">15 may<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/05/SOLICITUDES_VIVIENDA_NUEVA_08052026.pdf" target="_blank" rel="noopener noreferrer">8 may<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/05/SOLICITUDES_VIVIENDA_NUEVA_04052026.pdf" target="_blank" rel="noopener noreferrer">4 may<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/04/SOLICITUDES_VIVIENDA_NUEVA_24042026.pdf" target="_blank" rel="noopener noreferrer">24 abr<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/04/SOLICITUDES_VIVIENDA_NUEVA_17042026.pdf" target="_blank" rel="noopener noreferrer">17 abr<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/04/SOLICITUDES_VIVIENDA_NUEVA_10042026.pdf" target="_blank" rel="noopener noreferrer">10 abr<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/04/SOLICITUDES_VIVIENDA_NUEVA_02042026.pdf" target="_blank" rel="noopener noreferrer">2 abr<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/03/SOLICITUDES_VIVIENDA_NUEVA_27032026.pdf" target="_blank" rel="noopener noreferrer">27 mar<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/03/SOLICITUDES_VIVIENDA_NUEVA_20032026.pdf" target="_blank" rel="noopener noreferrer">20 mar<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/03/SOLICITUDES_VIVIENDA_NUEVA_13032026.pdf" target="_blank" rel="noopener noreferrer">13 mar<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/03/SOLICITUDES_VIVIENDA_NUEVA_06032026.pdf" target="_blank" rel="noopener noreferrer">6 mar<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/03/SOLICITUDES_VIVIENDA_NUEVA_27022026.pdf" target="_blank" rel="noopener noreferrer">27 feb<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/02/SOLICITUDES_VIVIENDA_NUEVA_20022026.pdf" target="_blank" rel="noopener noreferrer">20 feb<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/02/SOLICITUDES_VIVIENDA_NUEVA_13022026.pdf" target="_blank" rel="noopener noreferrer">13 feb<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/02/SOLICITUDES_VIVIENDA_NUEVA_06022026.pdf" target="_blank" rel="noopener noreferrer">6 feb<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/02/SOLICITUDES_VIVIENDA_NUEVA_30012026.pdf" target="_blank" rel="noopener noreferrer">30 ene<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/01/SOLICITUDES_VIVIENDA_NUEVA_23012026.pdf" target="_blank" rel="noopener noreferrer">23 ene<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/01/SOLICITUDES_VIVIENDA_NUEVA_16012026.pdf" target="_blank" rel="noopener noreferrer">16 ene<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/01/SOLICITUDES_VIVIENDA_NUEVA_09012026.pdf" target="_blank" rel="noopener noreferrer">9 ene<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/01/SOLICITUDES_VIVIENDA_NUEVA_02012026.pdf" target="_blank" rel="noopener noreferrer">2 ene<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+              <div data-anio="2025">
+                <h4>2025</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/SOLICITUDES_VIVIENDA_NUEVA_26122025.pdf" target="_blank" rel="noopener noreferrer">26 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/SOLICITUDES_VIVIENDA_NUEVA_19122025.pdf" target="_blank" rel="noopener noreferrer">19 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/SOLICITUDES_VIVIENDA_NUEVA_12122025.pdf" target="_blank" rel="noopener noreferrer">12 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/SOLICITUDES_VIVIENDA_NUEVA_05122025.pdf" target="_blank" rel="noopener noreferrer">5 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/SOLICITUDES_VIVIENDA_NUEVA_28112025.pdf" target="_blank" rel="noopener noreferrer">28 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/SOLICITUDES_VIVIENDA_NUEVA_21112025.pdf" target="_blank" rel="noopener noreferrer">21 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/SOLICITUDES_VIVIENDA_NUEVA_14112025.pdf" target="_blank" rel="noopener noreferrer">14 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/SOLICITUDES_VIVIENDA_NUEVA_07112025.pdf" target="_blank" rel="noopener noreferrer">7 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/SOLICITUDES_VIVIENDA_NUEVA_30102025.pdf" target="_blank" rel="noopener noreferrer">30 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/SOLICITUDES_VIVIENDA_NUEVA_24102025.pdf" target="_blank" rel="noopener noreferrer">24 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/SOLICITUDES_VIVIENDA_NUEVA_17102025.pdf" target="_blank" rel="noopener noreferrer">17 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/SOLICITUDES_VIVIENDA_NUEVA_10102025.pdf" target="_blank" rel="noopener noreferrer">10 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/SOLICITUDES_VIVIENDA_NUEVA_03102025.pdf" target="_blank" rel="noopener noreferrer">3 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/SOLICITUDES_VIVIENDA_NUEVA_26092025.pdf" target="_blank" rel="noopener noreferrer">26 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/SOLICITUDES_VIVIENDA_NUEVA_22092025.pdf" target="_blank" rel="noopener noreferrer">22 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/SOLICITUDES_VIVIENDA_NUEVA_12092025.pdf" target="_blank" rel="noopener noreferrer">12 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/SOLICITUDES_VIVIENDA_NUEVA_05092025.pdf" target="_blank" rel="noopener noreferrer">5 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/08/SOLICITUDES_VIVIENDA_NUEVA_29082025.pdf" target="_blank" rel="noopener noreferrer">29 ago<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/08/SOLICITUDES_VIVIENDA_NUEVA_22082025.pdf" target="_blank" rel="noopener noreferrer">22 ago<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+            </details>
+          </article>
+          <article class="serie" data-fondos="fogape" data-anios="2025 2024 2023">
+            <div class="serie-titulo">
+              <div><span class="chip fogape">FOGAPE</span> <span class="estado">Histórico</span><h3>Chile Apoya</h3><p>Reporte semanal del programa.</p></div>
+              <a class="boton secundario chico" href="https://www.fogape.cl/wp-content/uploads/2025/01/Fogape_Chile_Apoya_17012025.pdf" target="_blank" rel="noopener noreferrer">Último: 17 ene 2025<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>
+            </div>
+            <details>
+              <summary>Ver todos los reportes por fecha</summary>
+              <div data-anio="2025">
+                <h4>2025</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2025/01/Fogape_Chile_Apoya_17012025.pdf" target="_blank" rel="noopener noreferrer">17 ene<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2025/01/Fogape_Chile_Apoya_10012025.pdf" target="_blank" rel="noopener noreferrer">10 ene<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2025/01/Fogape_Chile_Apoya_03012025.pdf" target="_blank" rel="noopener noreferrer">3 ene<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+              <div data-anio="2024">
+                <h4>2024</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/12/Fogape_Chile_Apoya_27122024.pdf" target="_blank" rel="noopener noreferrer">27 dic<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/12/Fogape_Chile_Apoya_20122024.pdf" target="_blank" rel="noopener noreferrer">20 dic<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/12/Fogape_Chile_Apoya_13122024.pdf" target="_blank" rel="noopener noreferrer">13 dic<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/12/Fogape_Chile_Apoya_06122024.pdf" target="_blank" rel="noopener noreferrer">6 dic<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/11/Fogape_Chile_Apoya_29112024.pdf" target="_blank" rel="noopener noreferrer">29 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/11/Fogape_Chile_Apoya_22112024.pdf" target="_blank" rel="noopener noreferrer">22 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/11/Fogape_Chile_Apoya_15112024.pdf" target="_blank" rel="noopener noreferrer">15 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/11/Fogape_Chile_Apoya_08112024.pdf" target="_blank" rel="noopener noreferrer">8 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/11/Fogape_Chile_Apoya_04112024.pdf" target="_blank" rel="noopener noreferrer">4 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/10/Fogape_Chile_Apoya_25102024.pdf" target="_blank" rel="noopener noreferrer">25 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/10/Fogape_Chile_Apoya_18102024.pdf" target="_blank" rel="noopener noreferrer">18 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/10/Fogape_Chile_Apoya_11102024.pdf" target="_blank" rel="noopener noreferrer">11 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/10/Fogape_Chile_Apoya_04102024.pdf" target="_blank" rel="noopener noreferrer">4 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/09/Fogape_Chile_Apoya_27092024.pdf" target="_blank" rel="noopener noreferrer">27 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/09/Fogape_Chile_Apoya_23092024.pdf" target="_blank" rel="noopener noreferrer">23 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/09/Fogape_Chile_Apoya_13092024.pdf" target="_blank" rel="noopener noreferrer">13 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/09/Fogape_Chile_Apoya_06092024.pdf" target="_blank" rel="noopener noreferrer">6 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/08/Fogape_Chile_Apoya_30082024.pdf" target="_blank" rel="noopener noreferrer">30 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/08/Fogape_Chile_Apoya_23082024.pdf" target="_blank" rel="noopener noreferrer">23 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/08/Fogape_Chile_Apoya_16082024.pdf" target="_blank" rel="noopener noreferrer">16 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/08/Fogape_Chile_Apoya_09082024.pdf" target="_blank" rel="noopener noreferrer">9 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/08/Fogape_Chile_Apoya_05082024.pdf" target="_blank" rel="noopener noreferrer">5 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/01/Fogape_Chile_Apoya_26012024.pdf" target="_blank" rel="noopener noreferrer">26 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/01/Fogape_Chile_Apoya_19012024.pdf" target="_blank" rel="noopener noreferrer">19 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/01/Fogape_Chile_Apoya_12012024.pdf" target="_blank" rel="noopener noreferrer">12 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2024/01/Fogape_Chile_Apoya_05012024.pdf" target="_blank" rel="noopener noreferrer">5 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+              <div data-anio="2023">
+                <h4>2023</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/12/Fogape_Chile_Apoya_29122023.pdf" target="_blank" rel="noopener noreferrer">29 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/12/Fogape_Chile_Apoya_22122023.pdf" target="_blank" rel="noopener noreferrer">22 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/12/Fogape_Chile_Apoya_15122023.pdf" target="_blank" rel="noopener noreferrer">15 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/12/Fogape_Chile_Apoya_07122023.pdf" target="_blank" rel="noopener noreferrer">7 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/12/Fogape_Chile_Apoya_01122023.pdf" target="_blank" rel="noopener noreferrer">1 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/11/Fogape_Chile_Apoya_24112023.pdf" target="_blank" rel="noopener noreferrer">24 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/11/Fogape_Chile_Apoya_17112023-3.pdf" target="_blank" rel="noopener noreferrer">17 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/11/Fogape_Chile_Apoya_10112023.pdf" target="_blank" rel="noopener noreferrer">10 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/11/Fogape_Chile_Apoya_03112023.pdf" target="_blank" rel="noopener noreferrer">3 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/10/Fogape_Chile_Apoya_26102023.pdf" target="_blank" rel="noopener noreferrer">26 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/10/Fogape_Chile_Apoya_20102023.pdf" target="_blank" rel="noopener noreferrer">20 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/10/Fogape_Chile_Apoya_13102023.pdf" target="_blank" rel="noopener noreferrer">13 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/10/Fogape_Chile_Apoya_06102023.pdf" target="_blank" rel="noopener noreferrer">6 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/09/Fogape_Chile_Apoya_29092023.pdf" target="_blank" rel="noopener noreferrer">29 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/09/Fogape_Chile_Apoya_22092023-2.pdf" target="_blank" rel="noopener noreferrer">22 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/09/Fogape_Chile_Apoya_15092023.pdf" target="_blank" rel="noopener noreferrer">15 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/09/Fogape_Chile_Apoya_08092023.pdf" target="_blank" rel="noopener noreferrer">8 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/09/Fogape_Chile_Apoya_01092023.pdf" target="_blank" rel="noopener noreferrer">1 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/08/Fogape_Chile_Apoya_25082023.pdf" target="_blank" rel="noopener noreferrer">25 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/08/Fogape_Chile_Apoya_18082023.pdf" target="_blank" rel="noopener noreferrer">18 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/08/Fogape_Chile_Apoya_11082023.pdf" target="_blank" rel="noopener noreferrer">11 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/08/Fogape_Chile_Apoya_04082023.pdf" target="_blank" rel="noopener noreferrer">4 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/07/Fogape_Chile_Apoya_28072023.pdf" target="_blank" rel="noopener noreferrer">28 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/07/Fogape_Chile_Apoya_21072023.pdf" target="_blank" rel="noopener noreferrer">21 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/07/Fogape_Chile_Apoya_14072023.pdf" target="_blank" rel="noopener noreferrer">14 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/07/Fogape_Chile_Apoya_07072023.pdf" target="_blank" rel="noopener noreferrer">7 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/06/Fogape_Chile-Apoya_30062023.pdf" target="_blank" rel="noopener noreferrer">30 jun<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/06/Fogape_Chile-Apoya_23062023.pdf" target="_blank" rel="noopener noreferrer">23 jun<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/06/Fogape_Chile-Apoya_16062023.pdf" target="_blank" rel="noopener noreferrer">16 jun<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/06/Fogape_Chile-Apoya_09062023.pdf" target="_blank" rel="noopener noreferrer">9 jun<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/06/Fogape_Chile_Apoya_02062023.pdf" target="_blank" rel="noopener noreferrer">2 jun<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/05/Fogape_Chile_Apoya_26052023.pdf" target="_blank" rel="noopener noreferrer">26 may<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/05/Fogape_Chile_Apoya_19052023.pdf" target="_blank" rel="noopener noreferrer">19 may<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/05/Fogape_Chile_Apoya_12052023.pdf" target="_blank" rel="noopener noreferrer">12 may<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/05/FOGAPE_Chile_Apoya_05052023.pdf" target="_blank" rel="noopener noreferrer">5 may<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/04/Fogape_Chile_Apoya_28042023.pdf" target="_blank" rel="noopener noreferrer">28 abr<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/04/Fogape_Chile_Apoya_21042023.pdf" target="_blank" rel="noopener noreferrer">21 abr<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/04/Fogape_Chile_Apoya_14042023.pdf" target="_blank" rel="noopener noreferrer">14 abr<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/04/Fogape_Chile_Apoya_06042023.pdf" target="_blank" rel="noopener noreferrer">6 abr<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/03/Fogape_Chile_Apoya_31032023.pdf" target="_blank" rel="noopener noreferrer">31 mar<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/03/Fogape_Chile_Apoya_24032023.pdf" target="_blank" rel="noopener noreferrer">24 mar<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/03/Fogape_Chile_Apoya_17032023.pdf" target="_blank" rel="noopener noreferrer">17 mar<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/03/Fogape_Chile_Apoya_10032023.pdf" target="_blank" rel="noopener noreferrer">10 mar<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/03/Fogape_Chile_Apoya_03032023.pdf" target="_blank" rel="noopener noreferrer">3 mar<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/02/Fogape_Chile_Apoya_28022023.pdf" target="_blank" rel="noopener noreferrer">28 feb<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/02/Fogape_Chile_Apoya_24022023-1.pdf" target="_blank" rel="noopener noreferrer">24 feb<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/02/Fogape_Chile_Apoya_17022023.pdf" target="_blank" rel="noopener noreferrer">17 feb<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/02/Fogape_Chile_Apoya_13022023.pdf" target="_blank" rel="noopener noreferrer">13 feb<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/02/Fogape_Chile_Apoya_06022023.pdf" target="_blank" rel="noopener noreferrer">6 feb<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/02/Fogape_Chile_Apoya_31012023.pdf" target="_blank" rel="noopener noreferrer">31 ene<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://www.fogape.cl/wp-content/uploads/2023/01/Fogape_Chile_Apoya_30012023.pdf" target="_blank" rel="noopener noreferrer">30 ene<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+            </details>
+          </article>
+          <article class="serie" data-fondos="fogaes" data-anios="2026 2025">
+            <div class="serie-titulo">
+              <div><span class="chip fogaes">FOGAES</span> <span class="estado">Histórico</span><h3>Recuperación Productiva Regional</h3><p>Reporte semanal del programa.</p></div>
+              <a class="boton secundario chico" href="https://fogaes.cl/wp-content/uploads/2026/07/FOGAES_PROGRAMA_APOYO_REGIONAL_17072026.pdf" target="_blank" rel="noopener noreferrer">Último: 17 jul 2026<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>
+            </div>
+            <details>
+              <summary>Ver todos los reportes por fecha</summary>
+              <div data-anio="2026">
+                <h4>2026</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/07/FOGAES_PROGRAMA_APOYO_REGIONAL_17072026.pdf" target="_blank" rel="noopener noreferrer">17 jul<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/07/FOGAES_PROGRAMA_APOYO_REGIONAL_10072026.pdf" target="_blank" rel="noopener noreferrer">10 jul<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/07/FOGAES_PROGRAMA_APOYO_REGIONAL_03072026.pdf" target="_blank" rel="noopener noreferrer">3 jul<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/06/FOGAES_PROGRAMA_APOYO_REGIONAL_26062026.pdf" target="_blank" rel="noopener noreferrer">26 jun<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/06/FOGAES_PROGRAMA_APOYO_REGIONAL_19062026.pdf" target="_blank" rel="noopener noreferrer">19 jun<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/06/FOGAES_PROGRAMA_APOYO_REGIONAL_12062026.pdf" target="_blank" rel="noopener noreferrer">12 jun<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/06/FOGAES_PROGRAMA_APOYO_REGIONAL_05062026.pdf" target="_blank" rel="noopener noreferrer">5 jun<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/05/FOGAES_PROGRAMA_APOYO_REGIONAL_29052026.pdf" target="_blank" rel="noopener noreferrer">29 may<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/05/FOGAES_PROGRAMA_APOYO_REGIONAL_22052026.pdf" target="_blank" rel="noopener noreferrer">22 may<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/05/FOGAES_PROGRAMA_APOYO_REGIONAL_15052026.pdf" target="_blank" rel="noopener noreferrer">15 may<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/05/FOGAES_PROGRAMA_APOYO_REGIONAL_08052026.pdf" target="_blank" rel="noopener noreferrer">8 may<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/05/FOGAES_PROGRAMA_APOYO_REGIONAL_04052026.pdf" target="_blank" rel="noopener noreferrer">4 may<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/04/FOGAES_PROGRAMA_APOYO_REGIONAL_24042026.pdf" target="_blank" rel="noopener noreferrer">24 abr<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/04/FOGAES_PROGRAMA_APOYO_REGIONAL_17042026.pdf" target="_blank" rel="noopener noreferrer">17 abr<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/04/FOGAES_PROGRAMA_APOYO_REGIONAL_10042026.pdf" target="_blank" rel="noopener noreferrer">10 abr<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/04/FOGAES_PROGRAMA_APOYO_REGIONAL_02042026.pdf" target="_blank" rel="noopener noreferrer">2 abr<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/03/FOGAES_PROGRAMA_APOYO_REGIONAL_27032026.pdf" target="_blank" rel="noopener noreferrer">27 mar<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/03/FOGAES_PROGRAMA_APOYO_REGIONAL_20032026.pdf" target="_blank" rel="noopener noreferrer">20 mar<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/03/FOGAES_PROGRAMA_APOYO_REGIONAL_13032026.pdf" target="_blank" rel="noopener noreferrer">13 mar<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/03/FOGAES_PROGRAMA_APOYO_REGIONAL_06032026.pdf" target="_blank" rel="noopener noreferrer">6 mar<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/03/FOGAES_PROGRAMA_APOYO_REGIONAL_27022026.pdf" target="_blank" rel="noopener noreferrer">27 feb<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/02/FOGAES_PROGRAMA_APOYO_REGIONAL_20022026.pdf" target="_blank" rel="noopener noreferrer">20 feb<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/02/FOGAES_PROGRAMA_APOYO_REGIONAL_13022026.pdf" target="_blank" rel="noopener noreferrer">13 feb<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/02/FOGAES_PROGRAMA_APOYO_REGIONAL_06022026.pdf" target="_blank" rel="noopener noreferrer">6 feb<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/02/FOGAES_PROGRAMA_APOYO_REGIONAL_30012026.pdf" target="_blank" rel="noopener noreferrer">30 ene<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/01/FOGAES_PROGRAMA_APOYO_REGIONAL_23012026.pdf" target="_blank" rel="noopener noreferrer">23 ene<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/01/FOGAES_PROGRAMA_APOYO_REGIONAL_16012026.pdf" target="_blank" rel="noopener noreferrer">16 ene<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/01/FOGAES_PROGRAMA_APOYO_REGIONAL_09012026.pdf" target="_blank" rel="noopener noreferrer">9 ene<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/01/FOGAES_PROGRAMA_APOYO_REGIONAL_02012026.pdf" target="_blank" rel="noopener noreferrer">2 ene<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+              <div data-anio="2025">
+                <h4>2025</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/FOGAES_PROGRAMA_APOYO_REGIONAL_26122025.pdf" target="_blank" rel="noopener noreferrer">26 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/FOGAES_PROGRAMA_APOYO_REGIONAL_19122025.pdf" target="_blank" rel="noopener noreferrer">19 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/FOGAES_PROGRAMA_APOYO_REGIONAL_12122025.pdf" target="_blank" rel="noopener noreferrer">12 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/FOGAES_PROGRAMA_APOYO_REGIONAL_05122025.pdf" target="_blank" rel="noopener noreferrer">5 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/FOGAES_PROGRAMA_APOYO_REGIONAL_28112025.pdf" target="_blank" rel="noopener noreferrer">28 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/FOGAES_PROGRAMA_APOYO_REGIONAL_21112025.pdf" target="_blank" rel="noopener noreferrer">21 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/FOGAES_PROGRAMA_APOYO_REGIONAL_14112025.pdf" target="_blank" rel="noopener noreferrer">14 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/FOGAES_PROGRAMA_APOYO_REGIONAL_07112025.pdf" target="_blank" rel="noopener noreferrer">7 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/FOGAES_PROGRAMA_APOYO_REGIONAL_30102025.pdf" target="_blank" rel="noopener noreferrer">30 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/FOGAES_PROGRAMA_APOYO_REGIONAL_24102025.pdf" target="_blank" rel="noopener noreferrer">24 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/FOGAES_PROGRAMA_APOYO_REGIONAL_17102025.pdf" target="_blank" rel="noopener noreferrer">17 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/FOGAES_PROGRAMA_APOYO_REGIONAL_10102025.pdf" target="_blank" rel="noopener noreferrer">10 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/FOGAES_PROGRAMA_APOYO_REGIONAL_03102025.pdf" target="_blank" rel="noopener noreferrer">3 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/FOGAES_PROGRAMA_APOYO_REGIONAL_26092025.pdf" target="_blank" rel="noopener noreferrer">26 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/FOGAES_PROGRAMA_APOYO_REGIONAL_22092025.pdf" target="_blank" rel="noopener noreferrer">22 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/FOGAES_PROGRAMA_APOYO_REGIONAL_12092025.pdf" target="_blank" rel="noopener noreferrer">12 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/FOGAES_PROGRAMA_APOYO_REGIONAL_05092025.pdf" target="_blank" rel="noopener noreferrer">5 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/08/FOGAES_PROGRAMA_APOYO_REGIONAL_29082025.pdf" target="_blank" rel="noopener noreferrer">29 ago<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/08/FOGAES_PROGRAMA_APOYO_REGIONAL_22082025.pdf" target="_blank" rel="noopener noreferrer">22 ago<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+            </details>
+          </article>
+          <article class="serie" data-fondos="fogaes" data-anios="2026 2025 2024 2023">
+            <div class="serie-titulo">
+              <div><span class="chip fogaes">FOGAES</span> <span class="estado">Histórico</span><h3>Construcción</h3><p>Reporte semanal del programa.</p></div>
+              <a class="boton secundario chico" href="https://fogaes.cl/wp-content/uploads/2026/01/FOGAES_PROGRAMA_CONSTRUCCION_09012026.pdf" target="_blank" rel="noopener noreferrer">Último: 9 ene 2026<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>
+            </div>
+            <details>
+              <summary>Ver todos los reportes por fecha</summary>
+              <div data-anio="2026">
+                <h4>2026</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/01/FOGAES_PROGRAMA_CONSTRUCCION_09012026.pdf" target="_blank" rel="noopener noreferrer">9 ene<span class="visualmente-oculto"> de 2026</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+              <div data-anio="2025">
+                <h4>2025</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2026/01/FOGAES_PROGRAMA_CONSTRUCCION_31122025.pdf" target="_blank" rel="noopener noreferrer">31 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/FOGAES_PROGRAMA_CONSTRUCCION_26122025.pdf" target="_blank" rel="noopener noreferrer">26 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/FOGAES_PROGRAMA_CONSTRUCCION_19122025.pdf" target="_blank" rel="noopener noreferrer">19 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/FOGAES_PROGRAMA_CONSTRUCCION_12122025.pdf" target="_blank" rel="noopener noreferrer">12 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/12/FOGAES_PROGRAMA_CONSTRUCCION_05122025.pdf" target="_blank" rel="noopener noreferrer">5 dic<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/FOGAES_PROGRAMA_CONSTRUCCION_28112025.pdf" target="_blank" rel="noopener noreferrer">28 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/FOGAES_PROGRAMA_CONSTRUCCION_21112025.pdf" target="_blank" rel="noopener noreferrer">21 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/FOGAES_PROGRAMA_CONSTRUCCION_14112025.pdf" target="_blank" rel="noopener noreferrer">14 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/11/FOGAES_PROGRAMA_CONSTRUCCION_07112025.pdf" target="_blank" rel="noopener noreferrer">7 nov<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/FOGAES_PROGRAMA_CONSTRUCCION_30102025.pdf" target="_blank" rel="noopener noreferrer">30 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/FOGAES_PROGRAMA_CONSTRUCCION_24102025.pdf" target="_blank" rel="noopener noreferrer">24 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/FOGAES_PROGRAMA_CONSTRUCCION_17102025.pdf" target="_blank" rel="noopener noreferrer">17 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/FOGAES_PROGRAMA_CONSTRUCCION_10102025.pdf" target="_blank" rel="noopener noreferrer">10 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/10/FOGAES_PROGRAMA_CONSTRUCCION_03102025.pdf" target="_blank" rel="noopener noreferrer">3 oct<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/FOGAES_PROGRAMA_CONSTRUCCION_26092025.pdf" target="_blank" rel="noopener noreferrer">26 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/FOGAES_PROGRAMA_CONSTRUCCION_22092025.pdf" target="_blank" rel="noopener noreferrer">22 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/FOGAES_PROGRAMA_CONSTRUCCION_12092025.pdf" target="_blank" rel="noopener noreferrer">12 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/09/FOGAES_PROGRAMA_CONSTRUCCION_05092025.pdf" target="_blank" rel="noopener noreferrer">5 sep<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/08/FOGAES_PROGRAMA_CONSTRUCCION_29082025.pdf" target="_blank" rel="noopener noreferrer">29 ago<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/08/FOGAES_PROGRAMA_CONSTRUCCION_22082025.pdf" target="_blank" rel="noopener noreferrer">22 ago<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+              <div data-anio="2024">
+                <h4>2024</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_CONSTRUCCION_29112024.pdf" target="_blank" rel="noopener noreferrer">29 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_CONSTRUCCION_22112024.pdf" target="_blank" rel="noopener noreferrer">22 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_CONSTRUCCION_15112024.pdf" target="_blank" rel="noopener noreferrer">15 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_CONSTRUCCION_08112024.pdf" target="_blank" rel="noopener noreferrer">8 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_CONSTRUCCION_04112024.pdf" target="_blank" rel="noopener noreferrer">4 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_CONSTRUCCION_25102024.pdf" target="_blank" rel="noopener noreferrer">25 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_CONSTRUCCION_18102024.pdf" target="_blank" rel="noopener noreferrer">18 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_CONSTRUCCION_11102024.pdf" target="_blank" rel="noopener noreferrer">11 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_CONSTRUCCION_04102024.pdf" target="_blank" rel="noopener noreferrer">4 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_CONSTRUCCION_27092024.pdf" target="_blank" rel="noopener noreferrer">27 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_CONSTRUCCION_23092024.pdf" target="_blank" rel="noopener noreferrer">23 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_CONSTRUCCION_13092024.pdf" target="_blank" rel="noopener noreferrer">13 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_CONSTRUCCION_06092024.pdf" target="_blank" rel="noopener noreferrer">6 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/08/FOGAES_PROGRAMA_CONSTRUCCION_30082024.pdf" target="_blank" rel="noopener noreferrer">30 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_CONSTRUCCION_23082024.pdf" target="_blank" rel="noopener noreferrer">23 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_CONSTRUCCION_16082024.pdf" target="_blank" rel="noopener noreferrer">16 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_CONSTRUCCION_09082024.pdf" target="_blank" rel="noopener noreferrer">9 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_CONSTRUCCION_05082024.pdf" target="_blank" rel="noopener noreferrer">5 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/05/FOGAES_PROGRAMA_CONSTRUCCION_03052024.pdf" target="_blank" rel="noopener noreferrer">3 may<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/04/FOGAES_PROGRAMA_CONSTRUCCION_26042024.pdf" target="_blank" rel="noopener noreferrer">26 abr<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/04/FOGAES_PROGRAMA_CONSTRUCCION_19042024.pdf" target="_blank" rel="noopener noreferrer">19 abr<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/04/FOGAES_PROGRAMA_CONSTRUCCION_12042024.pdf" target="_blank" rel="noopener noreferrer">12 abr<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/04/FOGAES_PROGRAMA_CONSTRUCCION_05042024.pdf" target="_blank" rel="noopener noreferrer">5 abr<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/04/FOGAES_PROGRAMA_CONSTRUCCION_01042024.pdf" target="_blank" rel="noopener noreferrer">1 abr<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/03/FOGAES_PROGRAMA_CONSTRUCCION_22032024.pdf" target="_blank" rel="noopener noreferrer">22 mar<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/03/FOGAES_PROGRAMA_CONSTRUCCION-15032024.pdf" target="_blank" rel="noopener noreferrer">15 mar<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/03/FOGAES_PROGRAMA_CONSTRUCCION_08032024.pdf" target="_blank" rel="noopener noreferrer">8 mar<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/03/FOGAES_-PROGRAMA_CONSTRUCCION_01032024.pdf" target="_blank" rel="noopener noreferrer">1 mar<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/02/FOGAES_PROGRAMA_CONSTRUCCION_23022024.pdf" target="_blank" rel="noopener noreferrer">23 feb<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/02/FOGAES_-PROGRAMA_CONSTRUCCION_16022024.pdf" target="_blank" rel="noopener noreferrer">16 feb<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/02/FOGAES_-PROGRAMA_CONSTRUCCION_09022024.pdf" target="_blank" rel="noopener noreferrer">9 feb<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/02/FOGAES_PROGRAMA_CONSTRUCCION-02022024.pdf" target="_blank" rel="noopener noreferrer">2 feb<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/01/FOGAES_PROGRAMA_CONSTRUCCION-26012024.pdf" target="_blank" rel="noopener noreferrer">26 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/01/FOGAES_-PROGRAMA_CONSTRUCCION_19012024.pdf" target="_blank" rel="noopener noreferrer">19 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/01/FOGAES_-PROGRAMA_CONSTRUCCION_12012024.pdf" target="_blank" rel="noopener noreferrer">12 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/01/FOGAES_-PROGRAMA_CONSTRUCCION_05012024.pdf" target="_blank" rel="noopener noreferrer">5 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+              <div data-anio="2023">
+                <h4>2023</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/12/FOGAES_-PROGRAMA_CONSTRUCCION_29122023.pdf" target="_blank" rel="noopener noreferrer">29 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/12/FOGAES_-PROGRAMA_CONSTRUCCION_22122023.pdf" target="_blank" rel="noopener noreferrer">22 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/12/FOGAES_-PROGRAMA_CONSTRUCCION_15122023.pdf" target="_blank" rel="noopener noreferrer">15 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/12/FOGAES_-PROGRAMA_CONSTRUCCION_07122023.pdf" target="_blank" rel="noopener noreferrer">7 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/12/FOGAES_-PROGRAMA_CONSTRUCCION_01122023.pdf" target="_blank" rel="noopener noreferrer">1 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/11/FOGAES_-PROGRAMA_CONSTRUCCION_24112023.pdf" target="_blank" rel="noopener noreferrer">24 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/08/FOGAES_-PROGRAMA_CONSTRUCCION_17112023.pdf" target="_blank" rel="noopener noreferrer">17 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/11/FOGAES_-PROGRAMA_CONSTRUCCION_10112023.pdf" target="_blank" rel="noopener noreferrer">10 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/11/FOGAES_-PROGRAMA_CONSTRUCCION_03112023.pdf" target="_blank" rel="noopener noreferrer">3 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/10/FOGAES_-PROGRAMA_CONSTRUCCION_26102023.pdf" target="_blank" rel="noopener noreferrer">26 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/10/FOGAES_-PROGRAMA_CONSTRUCCION_20102023.pdf" target="_blank" rel="noopener noreferrer">20 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/10/FOGAES_-PROGRAMA_CONSTRUCCION_13102023.pdf" target="_blank" rel="noopener noreferrer">13 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/10/FOGAES_-PROGRAMA_CONSTRUCCION_06102023.pdf" target="_blank" rel="noopener noreferrer">6 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/09/FOGAES_-PROGRAMA_CONSTRUCCION_29092023.pdf" target="_blank" rel="noopener noreferrer">29 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/09/FOGAES_-PROGRAMA_CONSTRUCCION_22092023.pdf" target="_blank" rel="noopener noreferrer">22 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/09/FOGAES_-PROGRAMA_CONSTRUCCION_15092023.pdf" target="_blank" rel="noopener noreferrer">15 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/09/FOGAES_-PROGRAMA_CONSTRUCCION_08092023-1.pdf" target="_blank" rel="noopener noreferrer">8 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/09/FOGAES_-PROGRAMA_CONSTRUCCION_01092023.pdf" target="_blank" rel="noopener noreferrer">1 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/08/FOGAES_-PROGRAMA_CONSTRUCCION_25082023.pdf" target="_blank" rel="noopener noreferrer">25 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/08/FOGAES_-PROGRAMA_CONSTRUCCION_18082023.pdf" target="_blank" rel="noopener noreferrer">18 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/08/FOGAES_PROGRAMA_CONSTRUCCION_11082023.pdf" target="_blank" rel="noopener noreferrer">11 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/08/FOGAES_PROGRAMA_CONSTRUCCION_04082023.pdf" target="_blank" rel="noopener noreferrer">4 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/07/FOGAES_PROGRAMA_CONSTRUCCION_28072023.pdf" target="_blank" rel="noopener noreferrer">28 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/07/FOGAES_PROGRAMA_CONSTRUCCION_21072023.pdf" target="_blank" rel="noopener noreferrer">21 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/07/FOGAES_PROGRAMA_CONSTRUCCION_14072023.pdf" target="_blank" rel="noopener noreferrer">14 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/07/FOGAES_PROGRAMA_CONSTRUCCION_07072023.pdf" target="_blank" rel="noopener noreferrer">7 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/07/FOGAES_PROGRAMA_CONSTRUCCION_30062023.pdf" target="_blank" rel="noopener noreferrer">30 jun<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/07/FOGAES_PROGRAMA_CONSTRUCCION_23062023.pdf" target="_blank" rel="noopener noreferrer">23 jun<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/07/FOGAES_PROGRAMA_CONSTRUCCION_16062023.pdf" target="_blank" rel="noopener noreferrer">16 jun<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+            </details>
+          </article>
+          <article class="serie" data-fondos="fogaes" data-anios="2025 2024">
+            <div class="serie-titulo">
+              <div><span class="chip fogaes">FOGAES</span> <span class="estado">Histórico</span><h3>Endeudamiento</h3><p>Reporte semanal del programa.</p></div>
+              <a class="boton secundario chico" href="https://fogaes.cl/wp-content/uploads/2025/01/FOGAES_PROGRAMA_ENDEUDAMIENTO_17012025.pdf" target="_blank" rel="noopener noreferrer">Último: 17 ene 2025<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>
+            </div>
+            <details>
+              <summary>Ver todos los reportes por fecha</summary>
+              <div data-anio="2025">
+                <h4>2025</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/01/FOGAES_PROGRAMA_ENDEUDAMIENTO_17012025.pdf" target="_blank" rel="noopener noreferrer">17 ene<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/01/FOGAES_PROGRAMA_ENDEUDAMIENTO_10012025.pdf" target="_blank" rel="noopener noreferrer">10 ene<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2025/01/FOGAES_PROGRAMA_ENDEUDAMIENTO_03012025.pdf" target="_blank" rel="noopener noreferrer">3 ene<span class="visualmente-oculto"> de 2025</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+              <div data-anio="2024">
+                <h4>2024</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/12/FOGAES_PROGRAMA_ENDEUDAMIENTO_27122024.pdf" target="_blank" rel="noopener noreferrer">27 dic<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/12/FOGAES_PROGRAMA_ENDEUDAMIENTO_20122024.pdf" target="_blank" rel="noopener noreferrer">20 dic<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/12/FOGAES_PROGRAMA_ENDEUDAMIENTO_13122024.pdf" target="_blank" rel="noopener noreferrer">13 dic<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/12/FOGAES_PROGRAMA_ENDEUDAMIENTO_06122024.pdf" target="_blank" rel="noopener noreferrer">6 dic<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_ENDEUDAMIENTO_29112024.pdf" target="_blank" rel="noopener noreferrer">29 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_ENDEUDAMIENTO_22112024.pdf" target="_blank" rel="noopener noreferrer">22 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_ENDEUDAMIENTO_15112024.pdf" target="_blank" rel="noopener noreferrer">15 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_ENDEUDAMIENTO_08112024.pdf" target="_blank" rel="noopener noreferrer">8 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_ENDEUDAMIENTO_04112024.pdf" target="_blank" rel="noopener noreferrer">4 nov<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_ENDEUDAMIENTO_25102024.pdf" target="_blank" rel="noopener noreferrer">25 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_ENDEUDAMIENTO_18102024.pdf" target="_blank" rel="noopener noreferrer">18 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_ENDEUDAMIENTO_11102024.pdf" target="_blank" rel="noopener noreferrer">11 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_ENDEUDAMIENTO_04102024.pdf" target="_blank" rel="noopener noreferrer">4 oct<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_ENDEUDAMIENTO_27092024.pdf" target="_blank" rel="noopener noreferrer">27 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_ENDEUDAMIENTO_23092024.pdf" target="_blank" rel="noopener noreferrer">23 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_ENDEUDAMIENTO_13092024.pdf" target="_blank" rel="noopener noreferrer">13 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_ENDEUDAMIENTO_06092024.pdf" target="_blank" rel="noopener noreferrer">6 sep<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_ENDEUDAMIENTO_30082024.pdf" target="_blank" rel="noopener noreferrer">30 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_ENDEUDAMIENTO_23082024.pdf" target="_blank" rel="noopener noreferrer">23 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+            </details>
+          </article>
+          <article class="serie" data-fondos="fogaes" data-anios="2024 2023">
+            <div class="serie-titulo">
+              <div><span class="chip fogaes">FOGAES</span> <span class="estado">Histórico</span><h3>Vivienda</h3><p>Reporte semanal del programa.</p></div>
+              <a class="boton secundario chico" href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_8_29112024.pdf" target="_blank" rel="noopener noreferrer">Último: 29 nov 2024 (archivo 8)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>
+            </div>
+            <details>
+              <summary>Ver todos los reportes por fecha</summary>
+              <p>Desde agosto de 2024 fogaes.cl publicó dos archivos por fecha: 3 y 8.</p>
+              <div data-anio="2024">
+                <h4>2024</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_8_29112024.pdf" target="_blank" rel="noopener noreferrer">29 nov (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_3_29112024.pdf" target="_blank" rel="noopener noreferrer">29 nov (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_8_22112024.pdf" target="_blank" rel="noopener noreferrer">22 nov (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_3_22112024.pdf" target="_blank" rel="noopener noreferrer">22 nov (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_8_15112024.pdf" target="_blank" rel="noopener noreferrer">15 nov (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_3_15112024.pdf" target="_blank" rel="noopener noreferrer">15 nov (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_8_08112024.pdf" target="_blank" rel="noopener noreferrer">8 nov (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_3_08112024.pdf" target="_blank" rel="noopener noreferrer">8 nov (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_8_04112024.pdf" target="_blank" rel="noopener noreferrer">4 nov (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_3_04112024.pdf" target="_blank" rel="noopener noreferrer">4 nov (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_VIVIENDA_8_25102024.pdf" target="_blank" rel="noopener noreferrer">25 oct (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_VIVIENDA_3_25102024.pdf" target="_blank" rel="noopener noreferrer">25 oct (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_VIVIENDA_8_18102024.pdf" target="_blank" rel="noopener noreferrer">18 oct (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_VIVIENDA_3_18102024.pdf" target="_blank" rel="noopener noreferrer">18 oct (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_VIVIENDA_8_11102024.pdf" target="_blank" rel="noopener noreferrer">11 oct (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_VIVIENDA_3_11102024.pdf" target="_blank" rel="noopener noreferrer">11 oct (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_VIVIENDA_8_04102024.pdf" target="_blank" rel="noopener noreferrer">4 oct (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/10/FOGAES_PROGRAMA_VIVIENDA_3_04102024.pdf" target="_blank" rel="noopener noreferrer">4 oct (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_VIVIENDA_8_27092024.pdf" target="_blank" rel="noopener noreferrer">27 sep (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_VIVIENDA_3_27092024.pdf" target="_blank" rel="noopener noreferrer">27 sep (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_VIVIENDA_8_23092024.pdf" target="_blank" rel="noopener noreferrer">23 sep (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_VIVIENDA_3_23092024.pdf" target="_blank" rel="noopener noreferrer">23 sep (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_VIVIENDA_8_13092024.pdf" target="_blank" rel="noopener noreferrer">13 sep (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_VIVIENDA_3_13092024.pdf" target="_blank" rel="noopener noreferrer">13 sep (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_VIVIENDA_8_06092024.pdf" target="_blank" rel="noopener noreferrer">6 sep (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_VIVIENDA_3_06092024.pdf" target="_blank" rel="noopener noreferrer">6 sep (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_VIVIENDA_8_30082024.pdf" target="_blank" rel="noopener noreferrer">30 ago (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/09/FOGAES_PROGRAMA_VIVIENDA_3_30082024.pdf" target="_blank" rel="noopener noreferrer">30 ago (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_VIVIENDA_8_23082024.pdf" target="_blank" rel="noopener noreferrer">23 ago (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_VIVIENDA_3_23082024.pdf" target="_blank" rel="noopener noreferrer">23 ago (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_VIVIENDA_8_16082024.pdf" target="_blank" rel="noopener noreferrer">16 ago (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_VIVIENDA_3_16082024.pdf" target="_blank" rel="noopener noreferrer">16 ago (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_VIVIENDA_8_12082024.pdf" target="_blank" rel="noopener noreferrer">12 ago (archivo 8)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_VIVIENDA_3_12082024.pdf" target="_blank" rel="noopener noreferrer">12 ago (archivo 3)<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/08/FOGAES_PROGRAMA_VIVIENDA_05082024.pdf" target="_blank" rel="noopener noreferrer">5 ago<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/05/FOGAES_PROGRAMA_VIVIENDA_03052024.pdf" target="_blank" rel="noopener noreferrer">3 may<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/04/FOGAES_PROGRAMA_VIVIENDA_26042024.pdf" target="_blank" rel="noopener noreferrer">26 abr<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/04/FOGAES_PROGRAMA_VIVIENDA_19042024.pdf" target="_blank" rel="noopener noreferrer">19 abr<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/04/FOGAES_PROGRAMA_VIVIENDA_12042024.pdf" target="_blank" rel="noopener noreferrer">12 abr<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/04/FOGAES_PROGRAMA_VIVIENDA_05042024.pdf" target="_blank" rel="noopener noreferrer">5 abr<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/04/FOGAES_PROGRAMA_VIVIENDA_01042024.pdf" target="_blank" rel="noopener noreferrer">1 abr<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/03/FOGAES_PROGRAMA_VIVIENDA_22032024.pdf" target="_blank" rel="noopener noreferrer">22 mar<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/03/FOGAES_PROGRAMA_VIVIENDA_15032024.pdf" target="_blank" rel="noopener noreferrer">15 mar<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/03/FOGAES_PROGRAMA_VIVIENDA_08032024.pdf" target="_blank" rel="noopener noreferrer">8 mar<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/03/FOGAES_PROGRAMA_VIVIENDA_01032024.pdf" target="_blank" rel="noopener noreferrer">1 mar<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/02/FOGAES_PROGRAMA_VIVIENDA_23022024.pdf" target="_blank" rel="noopener noreferrer">23 feb<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/02/FOGAES_PROGRAMA_VIVIENDA_16022024.pdf" target="_blank" rel="noopener noreferrer">16 feb<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/02/FOGAES_PROGRAMA_VIVIENDA_09022024.pdf" target="_blank" rel="noopener noreferrer">9 feb<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/02/FOGAES_PROGRAMA_VIVIENDA_02022024.pdf" target="_blank" rel="noopener noreferrer">2 feb<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/01/FOGAES_PROGRAMA_VIVIENDA_26012024.pdf" target="_blank" rel="noopener noreferrer">26 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/01/FOGAES_PROGRAMA_VIVIENDA_19012024.pdf" target="_blank" rel="noopener noreferrer">19 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/01/FOGAES_PROGRAMA_VIVIENDA_12012024.pdf" target="_blank" rel="noopener noreferrer">12 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2024/01/FOGAES_PROGRAMA_VIVIENDA_05012024.pdf" target="_blank" rel="noopener noreferrer">5 ene<span class="visualmente-oculto"> de 2024</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+              <div data-anio="2023">
+                <h4>2023</h4>
+                <ul class="fechas">
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/12/FOGAES_PROGRAMA_VIVIENDA_29122023.pdf" target="_blank" rel="noopener noreferrer">29 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/12/FOGAES_PROGRAMA_VIVIENDA_22122023.pdf" target="_blank" rel="noopener noreferrer">22 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/12/FOGAES_PROGRAMA_VIVIENDA_15122023.pdf" target="_blank" rel="noopener noreferrer">15 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/12/FOGAES_PROGRAMA_VIVIENDA_07122023.pdf" target="_blank" rel="noopener noreferrer">7 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/12/FOGAES_PROGRAMA_VIVIENDA_01122023.pdf" target="_blank" rel="noopener noreferrer">1 dic<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/11/FOGAES_PROGRAMA_VIVIENDA_24112023.pdf" target="_blank" rel="noopener noreferrer">24 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/11/FOGAES_PROGRAMA_VIVIENDA_17112023.pdf" target="_blank" rel="noopener noreferrer">17 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/11/FOGAES_PROGRAMA_VIVIENDA_10112023.pdf" target="_blank" rel="noopener noreferrer">10 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/11/FOGAES_PROGRAMA_VIVIENDA_03112023.pdf" target="_blank" rel="noopener noreferrer">3 nov<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/10/FOGAES_PROGRAMA_VIVIENDA_26102023.pdf" target="_blank" rel="noopener noreferrer">26 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/10/FOGAES_PROGRAMA_VIVIENDA_20102023.pdf" target="_blank" rel="noopener noreferrer">20 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/10/FOGAES_PROGRAMA_VIVIENDA_13102023.pdf" target="_blank" rel="noopener noreferrer">13 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/10/FOGAES_PROGRAMA_VIVIENDA_06102023.pdf" target="_blank" rel="noopener noreferrer">6 oct<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/09/FOGAES_PROGRAMA_VIVIENDA_29092023.pdf" target="_blank" rel="noopener noreferrer">29 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/09/FOGAES_PROGRAMA_VIVIENDA_22092023.pdf" target="_blank" rel="noopener noreferrer">22 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/09/FOGAES_PROGRAMA_VIVIENDA_15092023.pdf" target="_blank" rel="noopener noreferrer">15 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/09/FOGAES_PROGRAMA_VIVIENDA_08092023.pdf" target="_blank" rel="noopener noreferrer">8 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/09/FOGAES_PROGRAMA_VIVIENDA_01092023.pdf" target="_blank" rel="noopener noreferrer">1 sep<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/08/FOGAES_PROGRAMA_VIVIENDA_25082023.pdf" target="_blank" rel="noopener noreferrer">25 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/08/FOGAES_PROGRAMA_VIVIENDA_18082023.pdf" target="_blank" rel="noopener noreferrer">18 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/08/FOGAES_PROGRAMA_VIVIENDA_11082023-1.pdf" target="_blank" rel="noopener noreferrer">11 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/08/FOGAES_PROGRAMA_VIVIENDA_04082023.pdf" target="_blank" rel="noopener noreferrer">4 ago<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/07/FOGAES_PROGRAMA_VIVIENDA_28072023.pdf" target="_blank" rel="noopener noreferrer">28 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/07/FOGAES_PROGRAMA_VIVIENDA_21072023.pdf" target="_blank" rel="noopener noreferrer">21 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/07/FOGAES_PROGRAMA_VIVIENDA_14072023.pdf" target="_blank" rel="noopener noreferrer">14 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/07/FOGAES_PROGRAMA_VIVIENDA_07072023.pdf" target="_blank" rel="noopener noreferrer">7 jul<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                  <li data-doc><a href="https://fogaes.cl/wp-content/uploads/2023/06/FOGAES_PROGRAMA_VIVIENDA_30062023.pdf" target="_blank" rel="noopener noreferrer">30 jun<span class="visualmente-oculto"> de 2023</span><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                </ul>
+              </div>
+            </details>
+          </article>
+        </section>
+        <section class="grupo-documentos" data-tipo="estados" aria-labelledby="h-estados">
+          <h2 id="h-estados">Estados financieros</h2>
+          <ul class="documentos">
+          <li data-doc data-fondos="fogape" data-anio="2025">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2026/04/Estados-Financieros-FOGAPE-31.12.2025.pdf" target="_blank" rel="noopener noreferrer">Estados financieros FOGAPE 2025<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Cuánto tiene el fondo y cómo le fue en el año.</p></div>
+            <span class="tipo">Al 31 dic 2025 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2025">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2026/04/Estados-Financieros-FOGAES-31.12.2025.pdf" target="_blank" rel="noopener noreferrer">Estados financieros FOGAES 2025<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Cuánto tiene el fondo y cómo le fue en el año.</p></div>
+            <span class="tipo">Al 31 dic 2025 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape" data-anio="2024">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2025/05/Estados-Financieros-FOGAPE-31.12.2024.pdf" target="_blank" rel="noopener noreferrer">Estados financieros FOGAPE 2024<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Cuánto tiene el fondo y cómo le fue en el año.</p></div>
+            <span class="tipo">Al 31 dic 2024 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2024">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2025/05/Estados-Financieros-FOGAES-31.12.2024.pdf" target="_blank" rel="noopener noreferrer">Estados financieros FOGAES 2024<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Cuánto tiene el fondo y cómo le fue en el año.</p></div>
+            <span class="tipo">Al 31 dic 2024 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape" data-anio="2023">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2024/04/EEFF-DICIEMBRE-2023-FOGAPE.pdf" target="_blank" rel="noopener noreferrer">Estados financieros FOGAPE 2023<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Cuánto tiene el fondo y cómo le fue en el año.</p></div>
+            <span class="tipo">Al 31 dic 2023 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2023">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2024/04/EEFF-DICIEMBRE-2023-FOGAES.pdf" target="_blank" rel="noopener noreferrer">Estados financieros FOGAES 2023<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Cuánto tiene el fondo y cómo le fue en el año.</p></div>
+            <span class="tipo">Al 31 dic 2023 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape" data-anio="2022">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2023/04/FONDO-DE-GARANTIA-BALANCE-2022.pdf" target="_blank" rel="noopener noreferrer">Estados financieros FOGAPE 2022<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Cuánto tiene el fondo y cómo le fue en el año.</p></div>
+            <span class="tipo">Al 31 dic 2022 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape" data-anio="2021">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2023/04/FONDO-DE-GARANTIA-BALANCE-2021.pdf" target="_blank" rel="noopener noreferrer">Estados financieros FOGAPE 2021<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Cuánto tiene el fondo y cómo le fue en el año.</p></div>
+            <span class="tipo">Al 31 dic 2021 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape" data-anio="2020">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2021/07/Fondo-de-Garantia-Balance-2020.pdf" target="_blank" rel="noopener noreferrer">Estados financieros FOGAPE 2020<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Cuánto tiene el fondo y cómo le fue en el año.</p></div>
+            <span class="tipo">Al 31 dic 2020 · PDF en fogape.cl</span>
+          </li>
+          </ul>
+        </section>
+        <section class="grupo-documentos" data-tipo="normativa" aria-labelledby="h-normativa">
+          <h2 id="h-normativa">Leyes, reglamentos y políticas</h2>
+          <ul class="documentos">
+          <li data-doc data-fondos="fogape" data-anio="2022">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2023/05/REGLAMENTO_CMF_FOGAPE_v24022022.pdf" target="_blank" rel="noopener noreferrer">Reglamento de administración de FOGAPE<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Quién puede pedir la garantía y en qué condiciones.</p></div>
+            <span class="tipo">24 feb 2022 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape" data-anio="1980">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2023/05/DL-3472_02-SEP-1980.pdf" target="_blank" rel="noopener noreferrer">Decreto Ley N° 3.472 (actualizado)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>La ley que creó FOGAPE.</p></div>
+            <span class="tipo">2 sep 1980 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape" data-anio="2026">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2026/08/Politica-de-Inversion-del-FOGAPE.pdf" target="_blank" rel="noopener noreferrer">Política de inversión de FOGAPE<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Cómo invierte el fondo sus recursos.</p></div>
+            <span class="tipo">30 jul 2026 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape fogaes" data-anio="2023">
+            <div><span class="chip fogape">FOGAPE</span> <span class="chip fogaes">FOGAES</span><br><a href="https://www.fogape.cl/wp-content/uploads/2023/05/REGLAMENTO_BANCO_CENTRAL_INVERSION_FONDOS-DE-GARANTIAS.pdf" target="_blank" rel="noopener noreferrer">Reglamento de inversión de los fondos de garantía (Banco Central)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>En qué instrumentos pueden invertir FOGAPE y FOGAES.</p></div>
+            <span class="tipo">2023 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape" data-anio="2014">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2016/10/LEY-20792_08-NOV-2014.pdf" target="_blank" rel="noopener noreferrer">Ley 20.792<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Modifica el Decreto Ley N° 3.472.</p></div>
+            <span class="tipo">8 nov 2014 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape" data-anio="2009">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.bcn.cl/leychile/navegar?idNorma=284139" target="_blank" rel="noopener noreferrer">Ley 20.318<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Aumenta el patrimonio de FOGAPE y aporta capital a BancoEstado.</p></div>
+            <span class="tipo">2 ene 2009 · Página web en bcn.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape" data-anio="2007">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2016/10/ley20202.pdf" target="_blank" rel="noopener noreferrer">Ley 20.202<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Modifica el Decreto Ley N° 3.472.</p></div>
+            <span class="tipo">3 ago 2007 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogape" data-anio="2007">
+            <div><span class="chip fogape">FOGAPE</span><br><a href="https://www.fogape.cl/wp-content/uploads/2016/10/Ley-20.179-sgr.pdf" target="_blank" rel="noopener noreferrer">Ley 20.179<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Regula las sociedades de garantía recíproca (SGR).</p></div>
+            <span class="tipo">20 jun 2007 · PDF en fogape.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2023">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2023/05/Ley_21453.pdf" target="_blank" rel="noopener noreferrer">Ley 21.543<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>La ley que creó FOGAES.</p></div>
+            <span class="tipo">13 feb 2023 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2026">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/19/44528/01/2857383.pdf" target="_blank" rel="noopener noreferrer">Decreto 238 exento: cambios a Apoyo a la Vivienda Nueva<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Ajusta los decretos 180 y 181 al nuevo tope de UF 6.000, los cupos y el plazo.</p></div>
+            <span class="tipo">19 ago 2026 · PDF en diariooficial.interior.gob.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2026">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/17/44526/01/2854867.pdf" target="_blank" rel="noopener noreferrer">Ley 21.836<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Sube a UF 6.000 el tope de la vivienda y extiende el programa hasta el 31 de mayo de 2028.</p></div>
+            <span class="tipo">17 ago 2026 · PDF en diariooficial.interior.gob.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2025">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2026/05/Decreto-181-exento-de-2025.-Reglamento-de-Administracion-del-Programa-de-Garantias-Apoyo-a-la-Vivienda-Nueva.pdf" target="_blank" rel="noopener noreferrer">Decreto 181 exento: Programa de Apoyo a la Vivienda Nueva<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Reglamento del programa: requisitos y condiciones.</p></div>
+            <span class="tipo">6 jun 2025 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2025">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2026/05/Decreto-180-exento-de-2025.-Reglas-generales-de-funcionamiento-del-Subsidio-a-la-Tasa-de-Interes-de-Creditos-Hipotecarios-de-Viviendas-Nuevas.pdf" target="_blank" rel="noopener noreferrer">Decreto 180 exento: subsidio a la tasa de interés<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Reglas del subsidio para créditos hipotecarios de viviendas nuevas.</p></div>
+            <span class="tipo">6 jun 2025 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2026">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2026/12/Politica_Inversion_FOGAES_diciembre_2026.pdf" target="_blank" rel="noopener noreferrer">Política de inversión de FOGAES<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Cómo invierte el fondo sus recursos.</p></div>
+            <span class="tipo">Nov 2026 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2025">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2026/05/Decreto-183-exento-de-2025-modifica-decreto-83-exento-de-2023.-Programa-de-Garantias-Apoyo-a-la-Construccion.pdf" target="_blank" rel="noopener noreferrer">Decreto 183 exento<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Modifica el reglamento del programa Construcción (Decreto 83).</p></div>
+            <span class="tipo">2025 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2024">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2024/06/Decreto-244-2508407.pdf" target="_blank" rel="noopener noreferrer">Decreto 244 exento: Programa de Apoyo al Endeudamiento<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Reglamento del programa.</p></div>
+            <span class="tipo">14 jun 2024 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2024">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2024/06/Decreto-242-2508405.pdf" target="_blank" rel="noopener noreferrer">Decreto 242 exento<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Modifica el reglamento del programa Vivienda (Decreto 84).</p></div>
+            <span class="tipo">2024 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2024">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2024/06/Decreto-241-2508404.pdf" target="_blank" rel="noopener noreferrer">Decreto 241 exento<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Modifica el reglamento del programa Construcción (Decreto 83).</p></div>
+            <span class="tipo">2024 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2024">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2024/06/Decreto-240-2508403.pdf" target="_blank" rel="noopener noreferrer">Decreto 240 exento<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Modifica el reglamento general de FOGAES (Decreto 82).</p></div>
+            <span class="tipo">2024 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2023">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2023/05/Reglamento_Vivienda.pdf" target="_blank" rel="noopener noreferrer">Decreto 84 exento: Programa de Apoyo a la Vivienda<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Reglamento del programa.</p></div>
+            <span class="tipo">16 mar 2023 · PDF en fogaes.cl</span>
+          </li>
+          <li data-doc data-fondos="fogaes" data-anio="2023">
+            <div><span class="chip fogaes">FOGAES</span><br><a href="https://fogaes.cl/wp-content/uploads/2023/05/Reglamento_Construccion.pdf" target="_blank" rel="noopener noreferrer">Decreto 83 exento: Programa de Apoyo a la Construcción<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a><p>Reglamento del programa.</p></div>
+            <span class="tipo">16 mar 2023 · PDF en fogaes.cl</span>
+          </li>
+          </ul>
+        </section>
+<!-- /LISTA -->
+      </div>
+      <p id="sin-documentos" class="sin-resultados" hidden></p>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Fondos de Garantía · Administrados por BancoEstado<br><small>Maqueta no oficial para discusión. Datos de fuentes públicas: fogape.cl, fogaes.cl, CMF, Diario Oficial, Senado, Banco Central y prensa.</small></p>
+      <ul>
+        <li><a href="buscar.html">Buscar</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="calendario.html">Calendario</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html?tipo=reclamo">Reclamos</a></li>
+        <li><a href="#" data-demo="Maqueta: declaración de accesibilidad aún no construida.">Accesibilidad</a></li>
+      </ul>
+    </div>
+    <nav class="contenedor organismos" aria-labelledby="titulo-organismos">
+      <h2 id="titulo-organismos">Organismos relacionados</h2>
+      <ul>
+        <li><a href="https://www.sii.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>SII <span aria-hidden="true">↗</span></strong><span>Servicio de Impuestos Internos</span><small>Trámites tributarios de personas y empresas</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+        <li><a href="https://www.cmfchile.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>CMF <span aria-hidden="true">↗</span></strong><span>Comisión para el Mercado Financiero</span><small>Fiscaliza FOGAPE y FOGAES</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Instituciones · Fondos de Garantía (maqueta no oficial)</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="aviso-maqueta" role="note"><strong>Maqueta / propuesta no oficial.</strong> Versión 1.4. Cifras, fechas y textos son de ejemplo.</div>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="marca" href="index.html" aria-label="Fondos de Garantía, inicio">
+        <picture>
+          <source media="(max-width: 374px)" srcset="img/logo-circulo.png" width="159" height="159">
+          <img src="img/logo-fondos.png" alt="" width="521" height="159">
+        </picture>
+      </a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button>
+      <nav class="nav-principal" id="nav-principal" aria-label="Principal">
+        <ul>
+          <li><a href="gerencia.html">La Gerencia</a></li>
+          <li><a href="instituciones.html" aria-current="page">Instituciones</a></li>
+          <li><a href="documentos.html">Documentos</a></li>
+          <li><a href="index.html#resultados">Resultados</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+          <li><a href="calendario.html">Calendario</a></li>
+          <li><a href="preguntas-frecuentes.html">Preguntas</a></li>
+        </ul>
+      </nav>
+      <a class="acceso-boton" href="acceso.html">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M17 9h-1V7a4 4 0 0 0-8 0v2H7a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-9a2 2 0 0 0-2-2Zm-7-2a2 2 0 1 1 4 0v2h-4V7Z"/></svg>
+        <span>SAFIO · SAFE<span class="visualmente-oculto"> — acceso a sistemas</span></span>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="heroe" aria-labelledby="titulo-instituciones">
+      <div class="contenedor">
+        <div>
+          <nav class="migas" aria-label="Ruta"><ol><li><a href="index.html">Inicio</a></li><li aria-current="page">Instituciones</li></ol></nav>
+          <h1 id="titulo-instituciones">¿Dónde pido mi crédito con garantía?</h1>
+          <p class="bajada">Los fondos no prestan dinero. El crédito se pide en una de estas instituciones: elige el fondo y entra a su sitio.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="contenedor seccion">
+      <div class="barra-faq">
+        <form class="buscador" role="search" data-simulado data-filtra>
+          <label class="visualmente-oculto" for="buscar-institucion">Buscar una institución</label>
+          <input id="buscar-institucion" type="search" placeholder="Busca tu banco o cooperativa">
+        </form>
+        <div class="filtros" role="group" aria-label="Filtrar instituciones por fondo" data-objetivo="lista-instituciones" style="margin:0">
+          <button type="button" aria-pressed="true" data-fondo="todos">Todos</button>
+          <button type="button" aria-pressed="false" data-fondo="fogape">FOGAPE</button>
+          <button type="button" aria-pressed="false" data-fondo="fogaes">FOGAES</button>
+          <button type="button" aria-pressed="false" data-fondo="fonavi">FONAVI</button>
+        </div>
+      </div>
+      <div class="barra-selectores">
+        <div class="campo">
+          <label for="programa-institucion">Programa</label>
+          <select id="programa-institucion"><option value="">Todos los programas</option></select>
+        </div>
+        <div class="campo">
+          <label for="estado-institucion">Estado del programa</label>
+          <select id="estado-institucion">
+            <option value="vigente">Vigentes</option>
+            <option value="terminado">Terminados</option>
+            <option value="">Vigentes y terminados</option>
+          </select>
+        </div>
+        <button class="boton secundario" type="button" id="limpiar-instituciones" hidden>Quitar filtros</button>
+      </div>
+      <p id="contador-instituciones" class="sin-resultados" aria-live="polite"></p>
+      <div id="sin-instituciones" class="importante" hidden></div>
+      <div id="lista-instituciones" data-fondo="todos">
+<!-- LISTA -->
+        <section class="grupo-fondo" data-fondo-grupo="fogape" aria-labelledby="h-fogape">
+          <h2 id="h-fogape"><span class="chip fogape">FOGAPE</span></h2>
+          <article class="serie programa" data-programa="tradicional" data-nombre="FOGAPE Tradicional" data-estado="vigente">
+            <span class="estado abierta">Vigente</span>
+            <h3>FOGAPE Tradicional</h3>
+            <p>Créditos para empresas que no tienen garantías suficientes.</p>
+            <div class="grupo-instituciones">
+              <h4>Bancos</h4>
+              <ul class="instituciones">
+                <li data-institucion="chile"><a href="https://www.bancochile.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco de Chile</strong><small>bancochile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="internacional"><a href="https://www.internacional.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Internacional</strong><small>internacional.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="estado" data-alias="banco estado"><a href="https://www.bancoestado.cl/" target="_blank" rel="noopener noreferrer"><strong>BancoEstado</strong><small>bancoestado.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="scotiabank"><a href="https://www.scotiabankchile.cl/" target="_blank" rel="noopener noreferrer"><strong>Scotiabank</strong><small>scotiabankchile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bci" data-alias="banco de credito e inversiones"><a href="https://www.bci.cl/" target="_blank" rel="noopener noreferrer"><strong>Bci</strong><small>bci.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="itau" data-alias="banco itau corpbanca"><a href="https://www.itau.cl/" target="_blank" rel="noopener noreferrer"><strong>Itaú Chile</strong><small>itau.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bice"><a href="https://banco.bice.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Bice</strong><small>banco.bice.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="santander"><a href="https://banco.santander.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Santander</strong><small>banco.santander.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="falabella"><a href="https://www.bancofalabella.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Falabella</strong><small>bancofalabella.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="consorcio"><a href="https://www.bancoconsorcio.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Consorcio</strong><small>bancoconsorcio.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Cooperativas</h4>
+              <ul class="instituciones">
+                <li data-institucion="coonfia" data-alias="cooperativa lautaro rosas"><a href="https://www.coonfia.cl/" target="_blank" rel="noopener noreferrer"><strong>Coonfia</strong><small>coonfia.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="oriencoop"><a href="https://www.oriencoop.cl/" target="_blank" rel="noopener noreferrer"><strong>Oriencoop</strong><small>oriencoop.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="coopeuch"><a href="https://www.coopeuch.cl/" target="_blank" rel="noopener noreferrer"><strong>Coopeuch</strong><small>coopeuch.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Sociedades de garantía recíproca</h4>
+              <ul class="instituciones">
+                <li data-institucion="maxxa"><a href="https://www.gomaxxa.com/" target="_blank" rel="noopener noreferrer"><strong>Maxxa</strong><small>gomaxxa.com <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="finfast"><a href="https://finfast.com/" target="_blank" rel="noopener noreferrer"><strong>FinFast</strong><small>finfast.com <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="progarantia"><a href="https://progarantia.cl/" target="_blank" rel="noopener noreferrer"><strong>ProGarantía</strong><small>progarantia.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="inge"><a href="https://www.inge.cl/" target="_blank" rel="noopener noreferrer"><strong>InGe</strong><small>inge.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="himmel"><a href="https://www.himmelgo.cl/" target="_blank" rel="noopener noreferrer"><strong>Himmel</strong><small>himmelgo.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <p class="fuente">Fuente: <a href="https://www.fogape.cl/instituciones/" target="_blank" rel="noopener noreferrer">Lista de fogape.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</p>
+          </article>
+          <article class="serie programa" data-programa="chile-apoya" data-nombre="FOGAPE Chile Apoya" data-estado="terminado">
+            <span class="estado">Terminado en 2024</span>
+            <h3>FOGAPE Chile Apoya</h3>
+            <p>Créditos para micro, pequeñas y medianas empresas. Ya no está vigente: se muestra como referencia.</p>
+            <div class="grupo-instituciones">
+              <h4>Bancos</h4>
+              <ul class="instituciones">
+                <li data-institucion="chile"><a href="https://www.bancochile.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco de Chile</strong><small>bancochile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="internacional"><a href="https://www.internacional.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Internacional</strong><small>internacional.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="estado" data-alias="banco estado"><a href="https://www.bancoestado.cl/" target="_blank" rel="noopener noreferrer"><strong>BancoEstado</strong><small>bancoestado.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="scotiabank"><a href="https://www.scotiabankchile.cl/" target="_blank" rel="noopener noreferrer"><strong>Scotiabank</strong><small>scotiabankchile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bci" data-alias="banco de credito e inversiones"><a href="https://www.bci.cl/" target="_blank" rel="noopener noreferrer"><strong>Bci</strong><small>bci.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="itau" data-alias="banco itau corpbanca"><a href="https://www.itau.cl/" target="_blank" rel="noopener noreferrer"><strong>Itaú Chile</strong><small>itau.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bice"><a href="https://banco.bice.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Bice</strong><small>banco.bice.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="santander"><a href="https://banco.santander.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Santander</strong><small>banco.santander.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="security"><a href="https://personas.bancosecurity.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Security</strong><small>personas.bancosecurity.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="consorcio"><a href="https://www.bancoconsorcio.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Consorcio</strong><small>bancoconsorcio.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Cooperativas</h4>
+              <ul class="instituciones">
+                <li data-institucion="coopeuch"><a href="https://www.coopeuch.cl/" target="_blank" rel="noopener noreferrer"><strong>Coopeuch</strong><small>coopeuch.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="oriencoop"><a href="https://www.oriencoop.cl/" target="_blank" rel="noopener noreferrer"><strong>Oriencoop</strong><small>oriencoop.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="coonfia" data-alias="cooperativa lautaro rosas"><a href="https://www.coonfia.cl/" target="_blank" rel="noopener noreferrer"><strong>Coonfia</strong><small>coonfia.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Sociedades de garantía recíproca</h4>
+              <ul class="instituciones">
+                <li data-institucion="maxxa"><a href="https://www.gomaxxa.com/" target="_blank" rel="noopener noreferrer"><strong>Maxxa</strong><small>gomaxxa.com <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="finfast"><a href="https://finfast.com/" target="_blank" rel="noopener noreferrer"><strong>FinFast</strong><small>finfast.com <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="inge"><a href="https://www.inge.cl/" target="_blank" rel="noopener noreferrer"><strong>InGe</strong><small>inge.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="progarantia"><a href="https://progarantia.cl/" target="_blank" rel="noopener noreferrer"><strong>ProGarantía</strong><small>progarantia.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <p class="fuente">Fuente: <a href="https://www.fogape.cl/wp-content/uploads/2025/01/Fogape_Chile_Apoya_17012025.pdf" target="_blank" rel="noopener noreferrer">Reporte del 17 de enero de 2025<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>. Es su último reporte publicado. Coonfia aparece en él con su nombre anterior, Cooperativa Lautaro Rosas.</p>
+          </article>
+        </section>
+        <section class="grupo-fondo" data-fondo-grupo="fogaes" aria-labelledby="h-fogaes">
+          <h2 id="h-fogaes"><span class="chip fogaes">FOGAES</span></h2>
+          <article class="serie programa" data-programa="vivienda-nueva" data-nombre="Apoyo a la Vivienda Nueva" data-estado="vigente">
+            <span class="estado abierta">Vigente</span>
+            <h3>Apoyo a la Vivienda Nueva</h3>
+            <p>Créditos hipotecarios para comprar una vivienda nueva, con subsidio a la tasa de interés.</p>
+            <div class="grupo-instituciones">
+              <h4>Bancos</h4>
+              <ul class="instituciones">
+                <li data-institucion="chile"><a href="https://www.bancochile.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco de Chile</strong><small>bancochile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="internacional"><a href="https://www.internacional.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Internacional</strong><small>internacional.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="estado" data-alias="banco estado"><a href="https://www.bancoestado.cl/" target="_blank" rel="noopener noreferrer"><strong>BancoEstado</strong><small>bancoestado.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bci" data-alias="banco de credito e inversiones"><a href="https://www.bci.cl/" target="_blank" rel="noopener noreferrer"><strong>Bci</strong><small>bci.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="itau" data-alias="banco itau corpbanca"><a href="https://www.itau.cl/" target="_blank" rel="noopener noreferrer"><strong>Itaú Chile</strong><small>itau.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bice"><a href="https://banco.bice.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Bice</strong><small>banco.bice.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="santander"><a href="https://banco.santander.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Santander</strong><small>banco.santander.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="falabella"><a href="https://www.bancofalabella.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Falabella</strong><small>bancofalabella.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="consorcio"><a href="https://www.bancoconsorcio.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Consorcio</strong><small>bancoconsorcio.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Cooperativas</h4>
+              <ul class="instituciones">
+                <li data-institucion="coopeuch"><a href="https://www.coopeuch.cl/" target="_blank" rel="noopener noreferrer"><strong>Coopeuch</strong><small>coopeuch.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Aseguradoras y mutuarias</h4>
+              <ul class="instituciones">
+                <li data-institucion="penta" data-alias="penta amh mutuos hipotecarios"><a href="https://www.amhchile.cl/" target="_blank" rel="noopener noreferrer"><strong>AMH Penta Vida</strong><small>amhchile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="renta"><a href="https://www.rentanacional.cl/" target="_blank" rel="noopener noreferrer"><strong>Renta Nacional</strong><small>rentanacional.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="metlife"><a href="https://www.metlife.cl/" target="_blank" rel="noopener noreferrer"><strong>MetLife Chile</strong><small>metlife.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="4life" data-alias="4 life"><a href="https://4lifehipotecario.cl/" target="_blank" rel="noopener noreferrer"><strong>4Life</strong><small>4lifehipotecario.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="myv" data-alias="myv"><a href="https://myvhipotecarios.cl/" target="_blank" rel="noopener noreferrer"><strong>Mutuos Hipotecarios M y V</strong><small>myvhipotecarios.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <p class="fuente">Fuente: <a href="https://fogaes.cl/sitio/instituciones-2/" target="_blank" rel="noopener noreferrer">Lista de fogaes.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</p>
+          </article>
+          <article class="serie programa" data-programa="regional" data-nombre="Recuperación Productiva Regional" data-estado="terminado">
+            <span class="estado">Terminado</span>
+            <h3>Recuperación Productiva Regional</h3>
+            <p>Créditos para empresas medianas y grandes. Ya no está vigente: se muestra como referencia.</p>
+            <div class="grupo-instituciones">
+              <h4>Bancos</h4>
+              <ul class="instituciones">
+                <li data-institucion="chile"><a href="https://www.bancochile.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco de Chile</strong><small>bancochile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="internacional"><a href="https://www.internacional.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Internacional</strong><small>internacional.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="estado" data-alias="banco estado"><a href="https://www.bancoestado.cl/" target="_blank" rel="noopener noreferrer"><strong>BancoEstado</strong><small>bancoestado.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="itau" data-alias="banco itau corpbanca"><a href="https://www.itau.cl/" target="_blank" rel="noopener noreferrer"><strong>Itaú Chile</strong><small>itau.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bice"><a href="https://banco.bice.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Bice</strong><small>banco.bice.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="santander"><a href="https://banco.santander.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Santander</strong><small>banco.santander.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="security"><a href="https://personas.bancosecurity.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Security</strong><small>personas.bancosecurity.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="consorcio"><a href="https://www.bancoconsorcio.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Consorcio</strong><small>bancoconsorcio.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bci" data-alias="banco de credito e inversiones"><a href="https://www.bci.cl/" target="_blank" rel="noopener noreferrer"><strong>Bci</strong><small>bci.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Sociedades de garantía recíproca</h4>
+              <ul class="instituciones">
+                <li data-institucion="masaval"><span class="sin-sitio"><strong>MásAval</strong><small>Sin sitio disponible</small></span></li>
+                <li data-institucion="inge"><a href="https://www.inge.cl/" target="_blank" rel="noopener noreferrer"><strong>InGe</strong><small>inge.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="finfast"><a href="https://finfast.com/" target="_blank" rel="noopener noreferrer"><strong>FinFast</strong><small>finfast.com <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Aseguradoras y mutuarias</h4>
+              <ul class="instituciones">
+                <li data-institucion="avla"><a href="https://www.avla.com/cl" target="_blank" rel="noopener noreferrer"><strong>Avla Seguros</strong><small>avla.com <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <p class="fuente">Fuente: <a href="https://fogaes.cl/wp-content/uploads/2026/07/FOGAES_PROGRAMA_APOYO_REGIONAL_17072026.pdf" target="_blank" rel="noopener noreferrer">Reporte del 17 de julio de 2026<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</p>
+          </article>
+          <article class="serie programa" data-programa="endeudamiento" data-nombre="Apoyo al Endeudamiento" data-estado="terminado">
+            <span class="estado">Terminado</span>
+            <h3>Apoyo al Endeudamiento</h3>
+            <p>Programa anterior de FOGAES. Ya no está vigente: se muestra como referencia.</p>
+            <div class="grupo-instituciones">
+              <h4>Bancos</h4>
+              <ul class="instituciones">
+                <li data-institucion="chile"><a href="https://www.bancochile.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco de Chile</strong><small>bancochile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="estado" data-alias="banco estado"><a href="https://www.bancoestado.cl/" target="_blank" rel="noopener noreferrer"><strong>BancoEstado</strong><small>bancoestado.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="scotiabank"><a href="https://www.scotiabankchile.cl/" target="_blank" rel="noopener noreferrer"><strong>Scotiabank</strong><small>scotiabankchile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bci" data-alias="banco de credito e inversiones"><a href="https://www.bci.cl/" target="_blank" rel="noopener noreferrer"><strong>Bci</strong><small>bci.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="itau" data-alias="banco itau corpbanca"><a href="https://www.itau.cl/" target="_blank" rel="noopener noreferrer"><strong>Itaú Chile</strong><small>itau.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="santander"><a href="https://banco.santander.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Santander</strong><small>banco.santander.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="falabella"><a href="https://www.bancofalabella.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Falabella</strong><small>bancofalabella.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Cooperativas</h4>
+              <ul class="instituciones">
+                <li data-institucion="oriencoop"><a href="https://www.oriencoop.cl/" target="_blank" rel="noopener noreferrer"><strong>Oriencoop</strong><small>oriencoop.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Tarjetas</h4>
+              <ul class="instituciones">
+                <li data-institucion="cat" data-alias="cat administradora de tarjetas"><a href="https://www.tarjetacencosud.cl/" target="_blank" rel="noopener noreferrer"><strong>Tarjeta Cencosud Scotiabank</strong><small>tarjetacencosud.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <p class="fuente">Fuente: <a href="https://fogaes.cl/wp-content/uploads/2025/01/FOGAES_PROGRAMA_ENDEUDAMIENTO_17012025.pdf" target="_blank" rel="noopener noreferrer">Reporte del 17 de enero de 2025<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</p>
+          </article>
+          <article class="serie programa" data-programa="construccion" data-nombre="Apoyo a la Construcción" data-estado="terminado">
+            <span class="estado">Terminado</span>
+            <h3>Apoyo a la Construcción</h3>
+            <p>Créditos para empresas de distintos tamaños. Ya no está vigente: se muestra como referencia.</p>
+            <div class="grupo-instituciones">
+              <h4>Bancos</h4>
+              <ul class="instituciones">
+                <li data-institucion="chile"><a href="https://www.bancochile.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco de Chile</strong><small>bancochile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="internacional"><a href="https://www.internacional.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Internacional</strong><small>internacional.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="estado" data-alias="banco estado"><a href="https://www.bancoestado.cl/" target="_blank" rel="noopener noreferrer"><strong>BancoEstado</strong><small>bancoestado.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="scotiabank"><a href="https://www.scotiabankchile.cl/" target="_blank" rel="noopener noreferrer"><strong>Scotiabank</strong><small>scotiabankchile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="itau" data-alias="banco itau corpbanca"><a href="https://www.itau.cl/" target="_blank" rel="noopener noreferrer"><strong>Itaú Chile</strong><small>itau.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bice"><a href="https://banco.bice.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Bice</strong><small>banco.bice.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="santander"><a href="https://banco.santander.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Santander</strong><small>banco.santander.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="security"><a href="https://personas.bancosecurity.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Security</strong><small>personas.bancosecurity.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="consorcio"><a href="https://www.bancoconsorcio.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Consorcio</strong><small>bancoconsorcio.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Sociedades de garantía recíproca</h4>
+              <ul class="instituciones">
+                <li data-institucion="inge"><a href="https://www.inge.cl/" target="_blank" rel="noopener noreferrer"><strong>InGe</strong><small>inge.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Aseguradoras y mutuarias</h4>
+              <ul class="instituciones">
+                <li data-institucion="continental" data-alias="compania de seguros de credito"><a href="https://www.continental.cl/" target="_blank" rel="noopener noreferrer"><strong>Seguros Continental</strong><small>continental.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="avla"><a href="https://www.avla.com/cl" target="_blank" rel="noopener noreferrer"><strong>Avla Seguros</strong><small>avla.com <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <p class="fuente">Fuente: <a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_CONSTRUCCION_29112024.pdf" target="_blank" rel="noopener noreferrer">Reporte del 29 de noviembre de 2024<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</p>
+          </article>
+          <article class="serie programa" data-programa="vivienda" data-nombre="Apoyo a la Vivienda" data-estado="terminado">
+            <span class="estado">Terminado</span>
+            <h3>Apoyo a la Vivienda</h3>
+            <p>Programa anterior al de Vivienda Nueva. Ya no está vigente: se muestra como referencia.</p>
+            <div class="grupo-instituciones">
+              <h4>Bancos</h4>
+              <ul class="instituciones">
+                <li data-institucion="chile"><a href="https://www.bancochile.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco de Chile</strong><small>bancochile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="estado" data-alias="banco estado"><a href="https://www.bancoestado.cl/" target="_blank" rel="noopener noreferrer"><strong>BancoEstado</strong><small>bancoestado.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="santander"><a href="https://banco.santander.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Santander</strong><small>banco.santander.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="itau" data-alias="banco itau corpbanca"><a href="https://www.itau.cl/" target="_blank" rel="noopener noreferrer"><strong>Itaú Chile</strong><small>itau.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bice"><a href="https://banco.bice.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Bice</strong><small>banco.bice.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="bci" data-alias="banco de credito e inversiones"><a href="https://www.bci.cl/" target="_blank" rel="noopener noreferrer"><strong>Bci</strong><small>bci.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="falabella"><a href="https://www.bancofalabella.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Falabella</strong><small>bancofalabella.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="scotiabank"><a href="https://www.scotiabankchile.cl/" target="_blank" rel="noopener noreferrer"><strong>Scotiabank</strong><small>scotiabankchile.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+                <li data-institucion="internacional"><a href="https://www.internacional.cl/" target="_blank" rel="noopener noreferrer"><strong>Banco Internacional</strong><small>internacional.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <div class="grupo-instituciones">
+              <h4>Cooperativas</h4>
+              <ul class="instituciones">
+                <li data-institucion="coopeuch"><a href="https://www.coopeuch.cl/" target="_blank" rel="noopener noreferrer"><strong>Coopeuch</strong><small>coopeuch.cl <span aria-hidden="true">↗</span></small><span class="visualmente-oculto"> (se abre en otra pestaña)</span></a></li>
+              </ul>
+            </div>
+            <p class="fuente">Fuente: <a href="https://fogaes.cl/wp-content/uploads/2024/11/FOGAES_PROGRAMA_VIVIENDA_8_29112024.pdf" target="_blank" rel="noopener noreferrer">Reporte del 29 de noviembre de 2024<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</p>
+          </article>
+        </section>
+<!-- /LISTA -->
+      </div>
+      <p id="mas-programas" hidden><button class="boton secundario" type="button"></button></p>
+      <div class="importante">
+        <h2>Antes de pedir tu crédito</h2>
+        <ul class="lista-check">
+          <li><strong>Compara:</strong> pide una simulación en varias instituciones y revisa tasa, plazo, cuota y meses de gracia.</li>
+          <li><strong>Cada institución decide:</strong> evalúa tu caso con sus propias políticas y puede rechazarlo.</li>
+          <li><strong>Revisa la dirección del sitio:</strong> la CMF ha alertado sobre páginas falsas que imitan a instituciones reales.</li>
+        </ul>
+      </div>
+      <p class="actualizacion">Listas y enlaces revisados el 21 de diciembre de 2026.</p>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Fondos de Garantía · Administrados por BancoEstado<br><small>Maqueta no oficial para discusión.</small></p>
+      <ul>
+        <li><a href="instituciones.html">Instituciones</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="calendario.html">Calendario</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html?tipo=reclamo">Reclamos</a></li>
+        <li><a href="#" data-demo="Maqueta: declaración de accesibilidad aún no construida.">Accesibilidad</a></li>
+      </ul>
+    </div>
+    <nav class="contenedor organismos" aria-labelledby="titulo-organismos">
+      <h2 id="titulo-organismos">Organismos relacionados</h2>
+      <ul>
+        <li><a href="https://www.sii.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>SII <span aria-hidden="true">↗</span></strong><span>Servicio de Impuestos Internos</span><small>Trámites tributarios de personas y empresas</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+        <li><a href="https://www.cmfchile.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>CMF <span aria-hidden="true">↗</span></strong><span>Comisión para el Mercado Financiero</span><small>Fiscaliza FOGAPE y FOGAES</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>

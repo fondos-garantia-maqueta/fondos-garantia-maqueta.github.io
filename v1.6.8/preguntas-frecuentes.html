@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="es-CL">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Preguntas frecuentes · Fondos de Garantía (maqueta no oficial)</title>
+  <link rel="icon" href="favicon.ico" sizes="16x16 32x32 48x48 64x64">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#contenido">Saltar al contenido</a>
+  <div class="aviso-maqueta" role="note"><strong>Maqueta / propuesta no oficial.</strong> Versión 1.6.8. Sitios oficiales: <a href="https://www.fogape.cl/" target="_blank" rel="noopener noreferrer">fogape.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a> y <a href="https://fogaes.cl/" target="_blank" rel="noopener noreferrer">fogaes.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>. Usa solo información pública, sin datos personales ni confidenciales. Lo marcado «ejemplo» es inventado.</div>
+
+  <header class="encabezado">
+    <div class="contenedor">
+      <a class="marca" href="index.html" aria-label="Fondos de Garantía, inicio">
+        <picture>
+          <source media="(max-width: 374px)" srcset="img/logo-circulo.png" width="159" height="159">
+          <img src="img/logo-fondos.png" alt="" width="521" height="159">
+        </picture>
+      </a>
+      <button class="boton-menu" type="button" aria-expanded="false" aria-controls="nav-principal">Menú</button>
+      <nav class="nav-principal" id="nav-principal" aria-label="Principal">
+        <ul>
+          <li><a href="instituciones.html">Dónde pedir crédito</a></li>
+          <li><a href="documentos.html">Documentos</a></li>
+          <li><a href="resultados.html">Resultados</a></li>
+          <li><a href="noticias.html">Noticias</a></li>
+          <li><a href="preguntas-frecuentes.html" aria-current="page">Preguntas</a></li>
+          <li><a href="gerencia.html">La Gerencia</a></li>
+        </ul>
+      </nav>
+      <a class="acceso-boton" href="acceso.html">
+        <span class="sello"><img src="img/logo-circulo.png" alt="" width="159" height="159"></span>
+        <span class="acceso-texto"><small><svg class="candado" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3h1a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8a2 2 0 0 1 2-2h1Zm2 0h6V7a3 3 0 0 0-6 0v3Z"/></svg><span class="ancho">Acceso para instituciones financieras</span><span class="angosto">Instituciones</span></small> SAFIO · SAFE</span>
+      </a>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="heroe" aria-labelledby="titulo-faq">
+      <div class="contenedor">
+        <div>
+          <nav class="migas" aria-label="Ruta"><ol><li><a href="index.html">Inicio</a></li><li aria-current="page">Preguntas frecuentes</li></ol></nav>
+          <h1 id="titulo-faq">Preguntas frecuentes</h1>
+          <p class="bajada">Respuestas cortas sobre FOGAPE, FOGAES y FONAVI, separadas para beneficiarios y para instituciones financieras.</p>
+        </div>
+      </div>
+    </section>
+
+    <div class="contenedor seccion">
+      <details class="origenes" id="origen">
+        <summary>Cada respuesta dice de dónde salió. Ver qué significa cada etiqueta</summary>
+        <dl>
+          <div><dt><span class="origen oficial">Fuente oficial</span></dt><dd>Leyes, reglamentos y sitios de los fondos o del Estado, con su enlace.</dd></div>
+          <div><dt><span class="origen prensa">Prensa</span></dt><dd>Noticia o comunicado publicado en un medio.</dd></div>
+          <div><dt><span class="origen referencia">Referencia no oficial</span></dt><dd>Orienta, pero no es del Estado ni de los fondos.</dd></div>
+          <div><dt><span class="origen calculo">Cálculo propio</span></dt><dd>Lo calculamos nosotros con un dato oficial, como pasar UF a pesos.</dd></div>
+          <div><dt><span class="origen sin-dato">Sin dato público</span></dt><dd>Lo buscamos y no lo encontramos publicado.</dd></div>
+          <div><dt><span class="origen ejemplo">Ejemplo</span></dt><dd>Inventado para mostrar cómo se vería el sitio.</dd></div>
+        </dl>
+      </details>
+      <div class="pestanas" role="tablist" aria-label="Tipo de público">
+        <button type="button" role="tab" id="tab-beneficiarios" aria-selected="true" aria-controls="lista-faq" data-grupo="beneficiarios">Beneficiarios</button>
+        <button type="button" role="tab" id="tab-instituciones" aria-selected="false" aria-controls="lista-faq" data-grupo="instituciones" tabindex="-1">Instituciones financieras</button>
+      </div>
+      <div class="barra-faq">
+        <form class="buscador" role="search" data-simulado data-filtra>
+          <label class="visualmente-oculto" for="buscar-faq">Buscar en preguntas frecuentes</label>
+          <input id="buscar-faq" type="search" placeholder="Ej.: pie, deuda, estafa">
+        </form>
+        <div class="filtros" role="group" aria-label="Filtrar preguntas por fondo" data-objetivo="lista-faq" style="margin:0">
+          <button type="button" aria-pressed="true" data-fondo="todos">Todos</button>
+          <button type="button" aria-pressed="false" data-fondo="fogape">FOGAPE</button>
+          <button type="button" aria-pressed="false" data-fondo="fogaes">FOGAES</button>
+          <button type="button" aria-pressed="false" data-fondo="fonavi">FONAVI</button>
+        </div>
+      </div>
+      <p id="contador-faq" class="sin-resultados" aria-live="polite"></p>
+      <div class="acordeon" id="lista-faq" role="tabpanel" aria-labelledby="tab-beneficiarios" data-fondo="todos">
+        <details id="p-como-obtengo-un-credito-con-garantia-fogape" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Cómo obtengo un crédito con garantía FOGAPE?</summary>
+          <div class="respuesta"><p>Se pide en una <a href="instituciones.html?fondo=fogape">institución participante</a>, como un banco o una cooperativa. El fondo no presta dinero: respalda una parte del crédito para que la institución pueda aprobarlo aunque no tengas garantías suficientes.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.fogape.cl/2023/06/30/preguntas-frecuentes/" target="_blank" rel="noopener noreferrer">preguntas frecuentes de fogape.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a> y <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 1.</span></p></div>
+        </details>
+        <details id="p-quienes-pueden-acceder-a-fogape" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Quiénes pueden acceder a FOGAPE?</summary>
+          <div class="respuesta"><p>Personas y empresas con actividad formalizada ante el SII y estas ventas anuales:</p><ul><li><strong>Micro:</strong> hasta unos $100 millones (UF 2.400)</li><li><strong>Pequeña:</strong> hasta unos $1.040 millones (UF 25.000)</li><li><strong>Mediana:</strong> hasta unos $4.160 millones (UF 100.000)</li></ul><p>También exportadores, organizaciones de pequeños empresarios y sostenedores educacionales. <a href="fogape.html#requisitos">Ver todos los requisitos</a></p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 3, y <a href="https://www.fogape.cl/2023/06/30/preguntas-frecuentes/" target="_blank" rel="noopener noreferrer">preguntas frecuentes de fogape.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, por los tamaños.</span> <span class="parte"><span class="origen calculo">Cálculo propio</span> pesos aproximados, con la UF del 22 de diciembre de 2026 ($41.606)</span></p></div>
+        </details>
+        <details id="p-fogape-me-presta-el-dinero-directamente" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿FOGAPE me presta el dinero directamente?</summary>
+          <div class="respuesta"><p>No, y tampoco lo regala. El crédito lo da el banco o la institución participante, y tú lo devuelves. FOGAPE solo respalda una parte ante el banco.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 1.</span></p></div>
+        </details>
+        <details id="p-cuanto-dinero-me-pueden-prestar" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Cuánto dinero me pueden prestar?</summary>
+          <div class="respuesta"><p>No hay un monto único: lo decide la institución al evaluar tu negocio, y la ley no fija un mínimo. Sumando todos sus créditos con garantía de FOGAPE, una empresa puede tener hasta UF 15.000 (unos $624 millones). Pide una simulación en varias y compara.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 4.</span> <span class="parte"><span class="origen calculo">Cálculo propio</span> pesos aproximados, con la UF del 22 de diciembre de 2026 ($41.606)</span></p></div>
+        </details>
+        <details id="p-que-parte-del-credito-respalda-fogape" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Qué parte del crédito respalda FOGAPE?</summary>
+          <div class="respuesta"><p>Tú siempre pagas el crédito completo. El respaldo es para el banco, si dejas de pagar. Como máximo, según la ley:</p><ul><li><strong>Micro y pequeña empresa</strong> (vendes hasta unos $1.040 millones al año, UF 25.000): hasta el 80% de lo que falte por pagar, en cada crédito de hasta UF 5.000 (unos $208 millones)</li><li><strong>Mediana empresa</strong> (vendes más que eso): hasta el 50%, en cada crédito de hasta UF 15.000 (unos $624 millones)</li></ul><p>Puede ser menos. Entre todos sus créditos con esta garantía, una empresa no puede pasar de UF 15.000.</p><p class="caso-ejemplo"><span class="ejemplo">ejemplo</span> Si faltan $5 millones por pagar y el respaldo es del 80%, el fondo le responde al banco por $4 millones. La empresa sigue debiendo los $5 millones.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículos 4 y 7.</span> <span class="parte"><span class="origen calculo">Cálculo propio</span> pesos aproximados, con la UF del 22 de diciembre de 2026 ($41.606)</span></p></div>
+        </details>
+        <details id="p-en-que-puedo-usar-el-credito-fogape" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿En qué puedo usar el crédito?</summary>
+          <div class="respuesta"><p>Solo en tu negocio: capital de trabajo (los gastos para funcionar) o proyectos de inversión. También puede respaldar un leasing.</p><p>No sirve para gastos personales, como arreglar tu casa o pagar estudios. Usar la plata en otra cosa es un delito.</p><p>La ley no nombra los vehículos ni el pago de otras deudas: pregunta en la institución.</p><p class="fuente"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículos 1, 3 y 4.</p></div>
+        </details>
+        <details id="p-que-papeles-me-piden-para-fogape" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Qué papeles o documentos me piden?</summary>
+          <div class="respuesta"><p>No encontramos una lista oficial: cada institución pide los suyos. Antes de ir, pregunta si necesitas:</p><ul><li>Carpeta tributaria del SII</li><li>Balance o registro de tus ventas y gastos</li><li>Escritura y poderes, si es una empresa</li></ul><p class="fuente"><span class="origen referencia">Referencia no oficial</span> es solo una orientación, según <a href="https://www.buk.cl/novedades/finanzas/credito-fogape" target="_blank" rel="noopener noreferrer">una guía de Buk<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, que no es una fuente oficial.</p></div>
+        </details>
+        <details id="p-fogape-dicom" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Puedo pedirlo si tengo deudas o estoy en DICOM?</summary>
+          <div class="respuesta"><p>La ley no lo prohíbe, pero la institución revisa tus deudas y puede rechazarte.</p><p>Eso no asegura el crédito: cada <a href="instituciones.html?fondo=fogape">institución participante</a> decide, y el reglamento de FOGAPE puede pedir más.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 3. No menciona este caso.</span></p></div>
+        </details>
+        <details id="p-fogape-extranjero" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Puedo pedirlo si soy extranjero?</summary>
+          <div class="respuesta"><p>La ley no pide una nacionalidad. Sí debes tener tu actividad formalizada en el SII.</p><p>Eso no asegura el crédito: cada <a href="instituciones.html?fondo=fogape">institución participante</a> decide, y el reglamento de FOGAPE puede pedir más.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 3, que no menciona la nacionalidad, y <a href="https://www.fogape.cl/2023/06/30/preguntas-frecuentes/" target="_blank" rel="noopener noreferrer">preguntas frecuentes de fogape.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, por el SII.</span></p></div>
+        </details>
+        <details id="p-fogape-negocio-nuevo" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Puedo pedirlo si mi negocio es nuevo?</summary>
+          <div class="respuesta"><p>La ley no fija una antigüedad mínima. Antes debes hacer el inicio de actividades en el SII.</p><p>Eso no asegura el crédito: cada <a href="instituciones.html?fondo=fogape">institución participante</a> decide, y el reglamento de FOGAPE puede pedir más.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 3, que no menciona la antigüedad, y <a href="https://www.fogape.cl/2023/06/30/preguntas-frecuentes/" target="_blank" rel="noopener noreferrer">preguntas frecuentes de fogape.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, por el SII.</span></p></div>
+        </details>
+        <details id="p-fogape-honorarios" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Puedo pedirlo si doy boletas de honorarios?</summary>
+          <div class="respuesta"><p>No hay una respuesta publicada: la ley no nombra las boletas de honorarios. Pregunta en una <a href="instituciones.html?fondo=fogape">institución participante</a> antes de juntar papeles.</p><p class="fuente"><span class="parte"><span class="origen sin-dato">Sin dato público</span> revisamos la <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 3.</span></p></div>
+        </details>
+        <details id="p-fogape-edad-mujer" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Hay algo especial para mujeres, o un límite de edad?</summary>
+          <div class="respuesta"><p>No en la ley: no da condiciones especiales a mujeres ni fija una edad. Se piden los mismos requisitos a todas las personas.</p><p>Eso no asegura el crédito: cada <a href="instituciones.html?fondo=fogape">institución participante</a> decide, y el reglamento de FOGAPE puede pedir más.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 3. No menciona este caso.</span></p></div>
+        </details>
+        <details id="p-sigue-disponible-fogape-chile-apoya" data-grupo="beneficiarios" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Sigue disponible FOGAPE Chile Apoya?</summary>
+          <div class="respuesta"><p>No, terminó en 2024. Hoy puedes consultar por FOGAPE Tradicional en una <a href="instituciones.html?fondo=fogape">institución participante</a>.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.fogape.cl/wp-content/uploads/2025/01/Fogape_Chile_Apoya_17012025.pdf" target="_blank" rel="noopener noreferrer">último reporte publicado, del 17 de enero de 2025<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</span> <span class="parte"><span class="origen sin-dato">Sin dato público</span> la fecha exacta de término.</span></p></div>
+        </details>
+        <details id="p-que-programas-fogaes-estan-vigentes" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Qué programas FOGAES están vigentes?</summary>
+          <div class="respuesta"><p>Hoy hay uno: Apoyo a la Vivienda Nueva. Los programas anteriores terminaron. Puedes verlos todos, con sus instituciones, en <a href="instituciones.html?fondo=fogaes&amp;estado=todos">Dónde pedir crédito</a>.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://fogaes.cl/sitio/instituciones-2/" target="_blank" rel="noopener noreferrer">fogaes.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, revisado el 21 de diciembre de 2026.</span></p></div>
+        </details>
+        <details id="p-que-requisitos-pide-apoyo-a-la-vivienda" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Qué requisitos pide Apoyo a la Vivienda Nueva?</summary>
+          <div class="respuesta"><p>Ser persona natural y comprar una vivienda nueva de hasta UF 6.000, con un crédito de hasta el 90% de su valor. Si firmaste la promesa de compraventa antes del 31 de diciembre de 2024, no puedes usar el programa. <a href="fogaes.html#requisitos">Ver todos los requisitos</a></p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 2, y <a href="https://www.minvu.gob.cl/fogaes/" target="_blank" rel="noopener noreferrer">Ministerio de Vivienda<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, por el 90%.</span></p></div>
+        </details>
+        <details id="p-sirve-para-una-vivienda-usada" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Sirve para una vivienda usada?</summary>
+          <div class="respuesta"><p>No. Apoyo a la Vivienda Nueva es solo para comprar una vivienda nueva. <a href="fogaes.html#requisitos">Ver todos los requisitos</a></p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 2.</span></p></div>
+        </details>
+        <details id="p-tiene-que-ser-mi-primera-vivienda" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Tiene que ser mi primera vivienda?</summary>
+          <div class="respuesta"><p>No. Tiene que ser una vivienda <strong>nueva</strong>, que se vende por primera vez, aunque tú ya tengas otra.</p><p><strong>La excepción:</strong> 6.000 de los 80.000 cupos son solo para quienes compran su primera vivienda, de hasta UF 3.000 (unos $125 millones) y cumplen lo que pide el subsidio DS1 o DS19.</p><p class="fuente"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1213759" target="_blank" rel="noopener noreferrer">Ley 21.748<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 1, y <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 2.</p></div>
+        </details>
+        <details id="p-puedo-comprar-para-arrendar" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Puedo comprar para arrendar o invertir?</summary>
+          <div class="respuesta"><p>La ley y el reglamento no lo prohíben ni lo mencionan. Pregunta en la <a href="instituciones.html?fondo=fogaes">institución participante</a> antes de firmar, porque puede tener sus propias condiciones.</p><p class="fuente"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1213759" target="_blank" rel="noopener noreferrer">Ley 21.748<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a> y <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</p></div>
+        </details>
+        <details id="p-sirve-con-subsidio-ds1-o-ds19" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Puedo usarlo junto con el subsidio DS1 o DS19?</summary>
+          <div class="respuesta"><p>Sí. La ley dice que siempre son compatibles. Además, hay 6.000 cupos reservados para esas personas, si es su primera vivienda y vale hasta UF 3.000 (unos $125 millones).</p><p class="fuente"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1213759" target="_blank" rel="noopener noreferrer">Ley 21.748<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 1.</p></div>
+        </details>
+        <details id="p-cuanto-pie-necesito" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Cuánto pie necesito?</summary>
+          <div class="respuesta"><p>El pie es la parte que pagas tú, sin crédito. Es <strong>al menos el 10%</strong>, porque el crédito llega hasta el 90%.</p><p>La institución puede pedirte más.</p><p class="caso-ejemplo"><span class="ejemplo">ejemplo</span> Para una vivienda de $150 millones necesitas al menos $15 millones.</p><p class="fuente"><span class="origen oficial">Fuente oficial</span> <a href="https://www.minvu.gob.cl/fogaes/" target="_blank" rel="noopener noreferrer">Ministerio de Vivienda<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</p></div>
+        </details>
+        <details id="p-sirve-para-terreno-construir-o-refinanciar" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Sirve para un terreno, construir o refinanciar?</summary>
+          <div class="respuesta"><p>No. El crédito es solo para pagar una vivienda nueva: no sirve para comprar un terreno, construir ni cambiar un crédito que ya tenías.</p><p>Si tu crédito ya es de este programa, sí puedes renegociarlo o llevarlo a otra institución participante sin perder la garantía. Pregunta antes qué pasa con la rebaja de la tasa.</p><p class="fuente"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículos 3 y 11.</p></div>
+        </details>
+        <details id="p-vivienda-dicom" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Puedo comprar si tengo deudas o estoy en DICOM?</summary>
+          <div class="respuesta"><ul><li><strong>Debo pensión de alimentos:</strong> no puedes, si estás en el registro de deudores y el crédito es de UF 50 o más (unos $2 millones).</li><li><strong>Tengo otras deudas o estoy en DICOM:</strong> el reglamento no lo prohíbe, pero la institución revisa tus deudas y puede rechazarte.</li></ul><p>Si te rechazan, la institución debe darte al menos un motivo.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículos 2 y 6.</span> <span class="parte"><span class="origen calculo">Cálculo propio</span> pesos aproximados, con la UF del 22 de diciembre de 2026 ($41.606)</span></p></div>
+        </details>
+        <details id="p-vivienda-extranjero" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Puedo comprar si soy extranjero?</summary>
+          <div class="respuesta"><p>El reglamento no pide una nacionalidad. La <a href="instituciones.html?fondo=fogaes">institución participante</a> evalúa tu crédito y decide.</p><p>Si te rechazan, la institución debe darte al menos un motivo.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículos 2 y 6. No menciona la nacionalidad.</span></p></div>
+        </details>
+        <details id="p-vivienda-edad" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Hay un límite de edad para el hipotecario?</summary>
+          <div class="respuesta"><p>El reglamento no pone un límite. La institución puede tener el suyo: pregunta hasta qué edad presta y a cuántos años.</p><p>Si te rechazan, la institución debe darte al menos un motivo.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículos 2 y 6. No menciona la edad.</span></p></div>
+        </details>
+        <details id="p-vivienda-sueldo" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Cuánto tengo que ganar? ¿Piden un sueldo mínimo?</summary>
+          <div class="respuesta"><p>El reglamento no fija un sueldo ni una renta mínima. Cada <a href="instituciones.html?fondo=fogaes">institución participante</a> decide con sus propias reglas de riesgo. Pide una simulación en varias y compara.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículos 2 y 6. No menciona un ingreso mínimo.</span></p></div>
+        </details>
+        <details id="p-que-gano-con-el-programa" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Qué gano con el programa? ¿El Estado me paga la mitad?</summary>
+          <div class="respuesta"><p><strong>No: el Estado no paga tu crédito. Tú lo pagas completo.</strong></p><p>Lo que ganas es una rebaja de hasta 0,60 puntos porcentuales en la tasa de interés. Además, el Estado te respalda ante el banco: si dejas de pagar, le responde por el 50% de lo que falte, y tú sigues debiendo.</p><p class="caso-ejemplo"><span class="ejemplo">ejemplo</span> Si dejas de pagar cuando faltan $80 millones, le responde al banco por $40 millones. Tú sigues debiendo los $80 millones.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1213759" target="_blank" rel="noopener noreferrer">Ley 21.748<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 1, por la rebaja, y <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículos 5 y 15, por la garantía.</span></p></div>
+        </details>
+        <details id="p-antes-de-firmar" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Qué reviso antes de la firma de la escritura?</summary>
+          <div class="respuesta"><p>El reglamento exige que la escritura de compraventa diga dos cosas:</p><ul><li>El <strong>porcentaje garantizado</strong> por el programa Apoyo a la Vivienda Nueva</li><li>El <strong>plazo</strong>, es decir, cuánto dura esa garantía</li></ul><p>Si falta algo, pide al banco que lo corrija antes de firmar. Pregunta también dónde queda escrita la rebaja de la tasa.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 10.</span></p></div>
+        </details>
+        <details id="p-hasta-cuando-puedo-pedirlo" data-grupo="beneficiarios" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Hasta cuándo puedo pedirlo?</summary>
+          <div class="respuesta"><p>Hasta el 31 de mayo de 2028, mientras queden cupos: son 80.000 en total. El plazo y el tope de UF 6.000 los fijó la Ley 21.836, de agosto de 2026.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.diariooficial.interior.gob.cl/publicaciones/2026/08/17/44526/01/2854867.pdf" target="_blank" rel="noopener noreferrer">Ley 21.836<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a> y <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 1.</span> <span class="parte"><span class="origen sin-dato">Sin dato público</span> cuántos cupos quedan.</span></p></div>
+        </details>
+        <details id="p-que-es-fonavi-y-como-me-beneficia" data-grupo="beneficiarios" data-fondo="fonavi">
+          <summary><span class="chip fonavi">FONAVI</span>¿Qué es FONAVI y cómo me beneficia?</summary>
+          <div class="respuesta"><p>Es un fondo en trámite: el Congreso lo aprobó, pero todavía no funciona. Compraría créditos hipotecarios a los bancos. Así los bancos liberarían recursos para entregar nuevos créditos a más familias.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.cmfchile.cl/portal/prensa/625/articles-115364_doc_pdf.pdf" target="_blank" rel="noopener noreferrer">presentación de la CMF<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a> y <a href="https://www.senado.cl/comunicaciones/noticias/reforma-al-mercado-de-capitales-y-financiamiento-de-la-casa-propia-vuelve" target="_blank" rel="noopener noreferrer">Senado, 21 de diciembre de 2026<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</span> <span class="parte"><span class="origen prensa">Prensa</span> <a href="https://www.latercera.com/pulso/noticia/diputados-despachan-reforma-al-mercado-de-capitales-y-queda-listo-para-convertirse-en-ley/" target="_blank" rel="noopener noreferrer">La Tercera, 22 de diciembre de 2026<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, por la aprobación.</span></p></div>
+        </details>
+        <details id="p-quien-administra-y-fiscaliza-los-fondos" data-grupo="beneficiarios" data-fondo="todos">
+          <summary>¿Quién administra y fiscaliza los fondos?</summary>
+          <div class="respuesta"><p>BancoEstado administra FOGAPE y FOGAES, a través de su Gerencia de Fondos de Garantía. La Comisión para el Mercado Financiero (CMF) los fiscaliza. FONAVI está en trámite: también lo administraría BancoEstado. <a href="gerencia.html">Conocer la Gerencia</a></p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 5, <a href="https://fogaes.cl/wp-content/uploads/2023/05/Ley_21453.pdf" target="_blank" rel="noopener noreferrer">Ley 21.543<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a> y <a href="https://www.senado.cl/comunicaciones/noticias/reforma-al-mercado-de-capitales-y-financiamiento-de-la-casa-propia-vuelve" target="_blank" rel="noopener noreferrer">Senado, 21 de diciembre de 2026<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, por FONAVI.</span></p></div>
+        </details>
+        <details id="p-que-pasa-si-no-puedo-pagar-mi" data-grupo="beneficiarios" data-fondo="todos">
+          <summary>¿Qué pasa si no puedo pagar mi deuda?</summary>
+          <div class="respuesta"><p>Sigues debiendo. La deuda es tuya: la garantía protege a la institución, no reemplaza tu pago. Si el fondo le paga su parte al banco, esa deuda no se borra: te la siguen cobrando.</p><p><strong>Con quién hablar:</strong> primero con el banco o institución que te dio el crédito, lo antes posible, para revisar alternativas. Si no te responde o no quedas conforme, puedes <a href="contacto.html?tipo=reclamo">ingresar un reclamo</a> o ir a la <a href="https://www.cmfchile.cl/" target="_blank" rel="noopener noreferrer">CMF<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 7, y <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 15.</span></p></div>
+        </details>
+        <details id="p-no-me-responden" data-grupo="beneficiarios" data-fondo="todos">
+          <summary>Pedí un crédito y no me responden. ¿Cuánto demora la respuesta?</summary>
+          <div class="respuesta"><p>No hay un plazo publicado. Solo la institución sabe en qué va tu solicitud: pregunta ahí primero.</p><p>El formulario de reclamos de FOGAPE incluye el motivo «no responde hace más de 5 días». Si es tu caso, puedes <a href="contacto.html?tipo=reclamo">ingresar un reclamo</a>.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.fogape.cl/formularios/formulario.aspx" target="_blank" rel="noopener noreferrer">formulario de reclamos de fogape.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</span> <span class="parte"><span class="origen sin-dato">Sin dato público</span> el plazo que tiene la institución para responder.</span></p></div>
+        </details>
+        <details id="p-que-pasa-con-la-deuda-si-fallezco" data-grupo="beneficiarios" data-fondo="todos">
+          <summary>¿Qué pasa con el crédito si fallece quien lo pidió?</summary>
+          <div class="respuesta"><p>No lo encontramos en las leyes de los fondos. Pregunta en el banco si el crédito tiene un seguro que pague la deuda en ese caso (seguro de desgravamen) y qué cubre.</p><p class="fuente"><span class="parte"><span class="origen sin-dato">Sin dato público</span> revisamos la <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a> y el <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</span></p></div>
+        </details>
+        <details id="p-me-ofrecieron-un-credito-por-mensaje" data-grupo="beneficiarios" data-fondo="todos">
+          <summary>Me ofrecieron un crédito de los fondos, ¿es una estafa?</summary>
+          <div class="respuesta"><p>Desconfía, sea por llamada, mensaje, correo, redes sociales o en persona. <strong>Los fondos no prestan dinero</strong>: el crédito se pide en una <a href="instituciones.html">institución participante</a>.</p><p><strong>Señales de estafa:</strong></p><ul><li>Te piden pagar antes de darte el crédito, por ejemplo por «notario», «seguro» o «abogado»</li><li>Te piden depositar en la cuenta de una persona</li><li>Te piden tus claves. No se las des a nadie</li></ul><p><strong>Antes de dar tus datos,</strong> revisa en la <a href="https://www.cmfchile.cl/" target="_blank" rel="noopener noreferrer">CMF<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a> que la institución esté autorizada.</p><p><strong>Si ya pagaste o diste tu clave,</strong> llama de inmediato a tu banco y haz la denuncia en <a href="https://www.chileatiende.gob.cl/fichas/32194-denuncia-ante-carabineros" target="_blank" rel="noopener noreferrer">Carabineros<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, también por internet, o en la <a href="https://www.chileatiende.gob.cl/fichas/1795" target="_blank" rel="noopener noreferrer">PDI<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</p><p class="fuente"><span class="origen oficial">Fuente oficial</span> <a href="https://www.cmfchile.cl/cmf/principal/Atencion-Ciudadana/Alertas-ciudadanas/Alertas/" target="_blank" rel="noopener noreferrer">alertas de la CMF<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a> sobre créditos falsos. <span class="origen prensa">Prensa</span> <a href="https://www.24horas.cl/te-sirve/bancoestado/bancoestado-alerta-ciberestafas-nunca-enviamos-enlaces" target="_blank" rel="noopener noreferrer">aviso de BancoEstado<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a> sobre las claves (24 Horas, 2025). <span class="origen sin-dato">Sin dato público</span> no encontramos avisos públicos de estafas con el nombre de estos fondos.</p></div>
+        </details>
+        <details id="p-donde-hago-un-reclamo" data-grupo="beneficiarios" data-fondo="todos">
+          <summary>¿Dónde hago un reclamo?</summary>
+          <div class="respuesta"><p>Primero en la institución donde pediste el crédito. Si no te responde o no quedas conforme, usa el <a href="contacto.html?tipo=reclamo">formulario de reclamos</a>. En esta maqueta es de demostración y no envía nada; en el sitio real llegaría a esa institución y a la CMF. También puedes reclamar directamente en la <a href="https://www.cmfchile.cl/" target="_blank" rel="noopener noreferrer">CMF<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.fogape.cl/formularios/formulario.aspx" target="_blank" rel="noopener noreferrer">formulario de reclamos de fogape.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, que avisa que el reclamo llega a la institución y a la CMF.</span></p></div>
+        </details>
+        <details id="p-como-ingreso-a-safio-o-safe" data-grupo="instituciones" data-fondo="todos">
+          <summary>¿Cómo ingreso a SAFIO o SAFE?</summary>
+          <div class="respuesta"><p>Con el botón <strong>SAFIO · SAFE</strong>, arriba a la derecha en todas las páginas. Cada sistema mantiene su dirección, usuarios y claves actuales.</p><p class="fuente"><span class="parte"><span class="origen ejemplo">Ejemplo</span> el botón es una propuesta de esta maqueta.</span></p></div>
+        </details>
+        <details id="p-que-es-una-licitacion-de-garantias" data-grupo="instituciones" data-fondo="todos">
+          <summary>¿Qué es una licitación de garantías?</summary>
+          <div class="respuesta"><p>El fondo ofrece un monto de garantías y las instituciones compiten por él. Cada una recibe una parte, que después usa para respaldar los créditos de sus clientes. Puedes ver un ejemplo real en la <a href="fogape.html#licitaciones">última licitación de FOGAPE</a>.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 5, y <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 18.</span></p></div>
+        </details>
+        <details id="p-como-participa-mi-institucion-en-una-licitacion" data-grupo="instituciones" data-fondo="fogape">
+          <summary><span class="chip fogape">FOGAPE</span>¿Cómo participa mi institución en una licitación FOGAPE?</summary>
+          <div class="respuesta"><p>Pueden participar bancos, cooperativas reguladas por la CMF y sociedades de garantía.</p><ol><li><a href="contacto.html?fondo=fogape">Contacta a la administración del fondo</a>.</li><li>Revisa las bases de la licitación, que fijan las condiciones, y su fecha en el <a href="calendario.html">calendario</a>.</li><li>Presenta tu oferta.</li><li>Si te adjudicas garantías, firmas un contrato con la administración.</li></ol><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=7134" target="_blank" rel="noopener noreferrer">ley de FOGAPE (DL 3.472)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículo 5, y <a href="https://www.fogape.cl/instituciones/" target="_blank" rel="noopener noreferrer">lista de instituciones de fogape.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</span> <span class="parte"><span class="origen ejemplo">Ejemplo</span> el contacto y las fechas del calendario.</span></p></div>
+        </details>
+        <details id="p-puede-sumarse-mi-institucion-a-apoyo-a" data-grupo="instituciones" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Puede sumarse mi institución a Apoyo a la Vivienda Nueva?</summary>
+          <div class="respuesta"><p>Pueden participar en la licitación:</p><ul><li>Bancos y sus filiales</li><li>Cooperativas de ahorro y crédito, las que indica la Ley General de Cooperativas en su artículo 87</li><li>Compañías de seguros</li><li>Administradoras de mutuos hipotecarios</li><li>Cajas de compensación</li></ul><p><strong>Los pasos:</strong></p><ol><li><a href="contacto.html?fondo=fogaes">Contacta a la administración del fondo</a>.</li><li>Revisa las bases de la licitación, que fijan las condiciones.</li><li>Presenta tu oferta.</li><li>Si te adjudicas garantías, firmas un contrato con la administración.</li></ol><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.bcn.cl/leychile/navegar?idNorma=1214070" target="_blank" rel="noopener noreferrer">reglamento del programa (Decreto 181)<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>, artículos 18, 19 y 23.</span> <span class="parte"><span class="origen sin-dato">Sin dato público</span> la fecha de la próxima licitación.</span> <span class="parte"><span class="origen ejemplo">Ejemplo</span> el contacto.</span></p></div>
+        </details>
+        <details id="p-donde-encuentro-los-reportes-de-los-programas" data-grupo="instituciones" data-fondo="fogaes">
+          <summary><span class="chip fogaes">FOGAES</span>¿Dónde encuentro los reportes de los programas FOGAES?</summary>
+          <div class="respuesta"><p>En <a href="documentos.html?fondo=fogaes&amp;tipo=reportes">Documentos</a>, agrupados por programa. Cada programa muestra primero su último reporte.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> reportes publicados en <a href="https://fogaes.cl/" target="_blank" rel="noopener noreferrer">fogaes.cl<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</span></p></div>
+        </details>
+        <details id="p-cuando-se-abre-la-primera-compra-de" data-grupo="instituciones" data-fondo="fonavi">
+          <summary><span class="chip fonavi">FONAVI</span>¿Cuándo se abre la primera compra de cartera FONAVI?</summary>
+          <div class="respuesta"><p>La fecha está por confirmar: el Congreso aprobó crear el fondo, pero falta que se publique la ley.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> <a href="https://www.senado.cl/comunicaciones/noticias/reforma-al-mercado-de-capitales-y-financiamiento-de-la-casa-propia-vuelve" target="_blank" rel="noopener noreferrer">Senado, 21 de diciembre de 2026<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</span> <span class="parte"><span class="origen sin-dato">Sin dato público</span> la fecha de la primera compra.</span></p></div>
+        </details>
+        <details id="p-olvide-mi-clave-de-safio-o-safe" data-grupo="instituciones" data-fondo="todos">
+          <summary>Olvidé mi clave de SAFIO o SAFE, ¿qué hago?</summary>
+          <div class="respuesta"><p>Entra a tu sistema desde <a href="acceso.html">Acceso a sistemas</a> y usa «Recuperar contraseña», al pie del ingreso. Este sitio no gestiona claves.</p><p class="fuente"><span class="parte"><span class="origen oficial">Fuente oficial</span> ingreso a <a href="https://www.fogape.cl/safio/General/login.aspx" target="_blank" rel="noopener noreferrer">SAFIO<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a> y a <a href="https://fogaes.cl/safe/General/login.aspx" target="_blank" rel="noopener noreferrer">SAFE<span class="visualmente-oculto"> (se abre en otra pestaña)</span></a>.</span></p></div>
+        </details>
+      </div>
+      <p id="sin-resultados" class="sin-resultados" hidden>No encontramos preguntas con ese criterio. Prueba otra palabra o elige «Todos».</p>
+
+      <div class="tarjeta suave ayuda-final" style="margin-top:2rem">
+        <div>
+          <h2>¿No encontraste tu respuesta?</h2>
+          <p style="margin:0">Escríbenos o ingresa un reclamo. Las consultas las respondería la Gerencia; los reclamos, la institución y la CMF.</p>
+        </div>
+        <a class="boton primario" href="contacto.html">Contactar</a>
+      </div>
+    </div>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>Fondos de Garantía · Administrados por BancoEstado<br><small>Maqueta no oficial para discusión. Datos de fuentes públicas: fogape.cl, fogaes.cl, CMF, Diario Oficial, Senado, Banco Central y prensa.</small></p>
+      <ul>
+        <li><a href="buscar.html">Buscar</a></li>
+        <li><a href="preguntas-frecuentes.html">Preguntas frecuentes</a></li>
+        <li><a href="calendario.html">Calendario</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+        <li><a href="contacto.html?tipo=reclamo">Reclamos</a></li>
+        <li><a href="#" data-demo="Maqueta: declaración de accesibilidad aún no construida.">Accesibilidad</a></li>
+      </ul>
+    </div>
+    <nav class="contenedor organismos" aria-labelledby="titulo-organismos">
+      <h2 id="titulo-organismos">Organismos relacionados</h2>
+      <ul>
+        <li><a href="https://www.sii.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>SII <span aria-hidden="true">↗</span></strong><span>Servicio de Impuestos Internos</span><small>Trámites tributarios de personas y empresas</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+        <li><a href="https://www.cmfchile.cl/" target="_blank" rel="noopener noreferrer">
+          <strong>CMF <span aria-hidden="true">↗</span></strong><span>Comisión para el Mercado Financiero</span><small>Fiscaliza FOGAPE y FOGAES</small><span class="visualmente-oculto"> (se abre en otra pestaña)</span>
+        </a></li>
+      </ul>
+    </nav>
+  </footer>
+  <script src="js/app.js"></script>
+</body>
+</html>
